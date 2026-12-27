@@ -1,17 +1,28 @@
 # Power Mac G5 Runway
 
-**A replacement carrier for the A1126 AirPort Extreme and Bluetooth card in the Late 2005 Power Mac G5.** This project reconstructs the missing Runway adapter, Apple 820-1830-A / 922-7152, as an editable KiCad design.
+[简体中文](README.zh-CN.md) · [Download v0.8 H28](https://github.com/ZYV5ge/PowerMac-G5-Runway/releases/tag/v0.8-H28) · [Schematic](docs/schematic.pdf) · [1:1 print sheets](docs/print-1to1.pdf) · [Report a measurement](https://github.com/ZYV5ge/PowerMac-G5-Runway/issues/new?template=measurement.yml)
 
-[简体中文](README.zh-CN.md) · [Schematic](docs/schematic.pdf) · [1:1 check sheets](docs/print-1to1.pdf) · [Test points](docs/test-points.html) · [Verification](docs/verification.md)
+Have an **A1126 AirPort Extreme / Bluetooth card** but no adapter? This project reconstructs the **820-1830-A / 922-7152** carrier that fits between the card and a **Late 2005 Power Mac G5** (PowerMac11,2) logic board.
+
+**Led by [ZYV5ge](https://github.com/ZYV5ge)** · Created with [Claude Code](https://github.com/claude) and [OpenAI Codex](https://github.com/codex) · [Design credits](CREDITS.md)
 
 > [!WARNING]
-> **v0.8 H28 is an untested prototype.** No physical fit, power-on, Wi-Fi, Bluetooth or EMC test has been completed. Keep R1–R4 unpopulated. The production logic board's Bluetooth pin assignments and supply still require measurements. Read the [open questions](docs/verification.md) before ordering or plugging anything in.
+> **Untested prototype. For unpowered review only.** Keep R1–R4 unpopulated. The Bluetooth supply, USB polarity and connector fit still need physical measurements. No system or EMC tests have been run.
 
 ![Front and rear of the unpopulated Runway H28 board, rendered from the v0.8 manufacturing layers](docs/board.png)
 
-## Who this is for
+## Start with your hardware
 
-The A1126 combo card needs a carrier to connect to a **PowerMac11,2** logic board. If you have the card but are missing the carrier, this repository provides the design files and a way to check the fit before making a board. Compatibility with other G5 generations is outside the scope of this design.
+| What you have | Where to start |
+| --- | --- |
+| An A1126 or a Late 2005 G5 | Print [seven A4 sheets](docs/print-1to1.pdf) at **100%**, without mirroring. Check the 100 mm and 50 mm rulers before comparing the connector, posts and antenna clearance. |
+| An original Runway adapter | Save the [test-point viewer](docs/test-points.html) locally. Record the [unpowered readings](verification/continuity.csv) and [share your results](https://github.com/ZYV5ge/PowerMac-G5-Runway/issues/new?template=measurement.yml). J1 slot numbers differ from J2 pin numbers. |
+| A KiCad workstation | Download the [complete source tree](https://github.com/ZYV5ge/PowerMac-G5-Runway/archive/refs/heads/main.zip). Open [the project](hardware/kicad/runway_replica.kicad_pro) in KiCad 9 with the local libraries and models intact. |
+| A fabrication or assembly question | Read the [CAM review](docs/fabrication.md) alongside the [BOM](hardware/assembly/BOM.csv), [placements](hardware/assembly/positions.csv), [STEP](hardware/assembly/assembly_mechanical.step) and [Gerbers](hardware/gerber/). |
+
+## Target and dimensions
+
+Compatibility with other generations of Power Mac G5 has not been assessed.
 
 | Part | v0.8 H28 |
 | --- | --- |
@@ -21,12 +32,15 @@ The A1126 combo card needs a carrier to connect to a **PowerMac11,2** logic boar
 | H28 | **2.80 mm** nominal board-to-board spacing with the card mated |
 | Assembly | J2 and C1–C6. Four optional links ship open in the design |
 
-## Start here
+## What still needs an original board
 
-1. Download the [v0.8 H28 prerelease](https://github.com/ZYV5ge/PowerMac-G5-Runway/releases/tag/v0.8-H28) or clone this repository. Open [runway_replica.kicad_pro](hardware/kicad/runway_replica.kicad_pro) in KiCad 9 with the neighboring libraries and models intact.
-2. Print the [seven A4 pages](docs/print-1to1.pdf) at **100% / Actual size**. Check the 100 mm horizontal and 50 mm vertical bars. The reverse views already account for orientation. The sheets include Chinese labels and component identifiers.
-3. Review [fabrication and assembly](docs/fabrication.md), [BOM](hardware/assembly/BOM.csv), [placements](hardware/assembly/positions.csv) and [nominal STEP assembly](hardware/assembly/assembly_mechanical.step). The [Gerbers and plated drills](hardware/gerber/) are for engineering review.
-4. Save [the offline test-point viewer](docs/test-points.html) locally and open it in a browser. Use the [blank continuity worksheet](verification/continuity.csv) to record actual measurements. Check the [100-pin slot](verification/slot.csv) and [80-pin card connector](verification/card.csv) separately. Their numbering differs.
+| Design assumption | Evidence needed |
+| --- | --- |
+| J1 slots 76 and 78 carry Bluetooth USB. Slot 79 has its own supply. | Verify polarity and power routing on the production board. The supply name in KiCad is provisional. |
+| Slots 77 and 81 are isolated by default. | Check each contact against known ground and check 77 against 43. **J2.77 is a separate card-side ground.** |
+| J2 and the posts locate the A1126 at 2.80 mm. | Identify the actual plug and check the shoulder heights, edge thickness and case clearance. |
+
+See the [slot map](verification/slot.csv), [card map](verification/card.csv) and [design changes](CREDITS.md). The priority is an original 820-1830-A measured with the card and host disconnected.
 
 ## What has been checked
 
@@ -40,8 +54,8 @@ Run the offline checks from the repository root with Python 3.10 or newer.
 python3 tools/verify.py
 ```
 
-## Help verify an original board
+## Contribute and reuse
 
-The most useful contributions are unpowered continuity measurements from an original 820-1830-A, connector identification, and dimensions from a matching logic board and A1126. See [how to report measurements](CONTRIBUTING.md) and [source notes](docs/sources.md).
+[Measurement guide](CONTRIBUTING.md) · [Source notes](docs/sources.md) · [Revision history](CHANGELOG.md) · [Design credits](CREDITS.md)
 
-Maintained by [@ZYV5ge](https://github.com/ZYV5ge). Independent community hardware project, unaffiliated with Apple. [Hardware under CERN-OHL-S-2.0, software under MIT, documentation under CC BY 4.0](LICENSE.md).
+Independent community project, unaffiliated with Apple. [Hardware under CERN-OHL-S-2.0, software under MIT, documentation under CC BY 4.0](LICENSE.md).

@@ -1,5 +1,11 @@
 # Design history
 
+## Community documentation
+
+- Credit [ZYV5ge, Claude Code and OpenAI Codex](CREDITS.md) and compare the v0.4 and v0.8 H28 interface assignments.
+- Add a [measurement form](https://github.com/ZYV5ge/PowerMac-G5-Runway/issues/new?template=measurement.yml) and bilingual navigation for card owners, original-board owners and designers.
+- The [v0.8 H28 release](https://github.com/ZYV5ge/PowerMac-G5-Runway/releases/tag/v0.8-H28) retains its original files and checksums. The board design is unchanged.
+
 ## v0.8 H28 · first public prototype
 
 - Shifted the Z2 rear contact and mask 0.25 mm in X without moving its hole.

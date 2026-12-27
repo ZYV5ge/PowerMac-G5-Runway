@@ -1,6 +1,10 @@
 # Help verify a board · 欢迎提交实测结果
 
-Open an [issue](https://github.com/ZYV5ge/PowerMac-G5-Runway/issues/new) in English or Chinese. Include the exact board revision. Original hardware measurements are especially valuable.
+Use the [measurement form](https://github.com/ZYV5ge/PowerMac-G5-Runway/issues/new?template=measurement.yml) for observations or [open a general issue](https://github.com/ZYV5ge/PowerMac-G5-Runway/issues/new) for other questions. English and Chinese are both welcome.
+
+[提交实测表单](https://github.com/ZYV5ge/PowerMac-G5-Runway/issues/new?template=measurement.yml) · [其他问题](https://github.com/ZYV5ge/PowerMac-G5-Runway/issues/new)
+
+Include the exact board revision. Original hardware measurements are especially valuable.
 
 | Record / 记录 | Include / 内容 |
 | --- | --- |

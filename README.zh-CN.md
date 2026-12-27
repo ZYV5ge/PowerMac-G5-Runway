@@ -1,22 +1,28 @@
 # Power Mac G5 Runway 无线转接板复刻
 
-[English](README.md) · [原理图](docs/schematic.pdf) · [1:1 打印图](docs/print-1to1.pdf) · [裸板测点图](docs/test-points.html) · [试制资料](https://github.com/ZYV5ge/PowerMac-G5-Runway/releases/tag/v0.8-H28)
+[English](README.md) · [下载 v0.8 H28](https://github.com/ZYV5ge/PowerMac-G5-Runway/releases/tag/v0.8-H28) · [原理图](docs/schematic.pdf) · [1:1 打印图](docs/print-1to1.pdf) · [提交实测结果](https://github.com/ZYV5ge/PowerMac-G5-Runway/issues/new?template=measurement.yml)
 
-这套工程面向有 A1126 无线组合卡、缺少原装转接板的 Power Mac G5 Late 2005（PowerMac11,2）用户。目标是复刻 820-1830-A / 922-7152，让原板持有人、维修者和硬件开发者可以一起核对并改进设计。
+手上有 **A1126 无线组合卡**，却缺少连接主板的转接板？本项目复刻 **Power Mac G5 Late 2005**（PowerMac11,2）使用的 Runway 转接板，目标板号为 **820-1830-A / 922-7152**。
+
+**[ZYV5ge](https://github.com/ZYV5ge) 发起并维护** · [Claude Code](https://github.com/claude) 和 [OpenAI Codex](https://github.com/codex) 参与创作 · [分工与版本对照](CREDITS.md)
 
 > [!WARNING]
-> **v0.8 H28 是尚未实机验证的试制设计。** 尚未完成试插、上电、Wi-Fi、蓝牙或整机 EMC 测试。R1 至 R4 全部空焊。量产主板蓝牙端子和供电仍待实测。请勿直接下单装机。
+> **v0.8 H28 尚未实机验证，目前只供断电核对。** R1 至 R4 全部空焊。蓝牙供电、USB 极性和连接器配合仍待实测。尚未试插、上电或进行无线功能与整机 EMC 测试。
 
-![制板文件生成的正反面裸板预览](docs/board.png)
+![由制板数据绘制的正反面裸板预览](docs/board.png)
 
-## 文件怎么用
+## 按手头的设备选择资料
 
-- 用 KiCad 9 打开[工程](hardware/kicad/runway_replica.kicad_pro)。同目录保留符号、封装和模型库。只有 2.80 mm 板间合高这一版，**PCB 标称厚度为 1.00 mm**，四层，外形 58.32 × 59.60 mm。
-- [七页打印核对图](docs/print-1to1.pdf)按 A4 单面、实际大小 100% 打印。核实横尺 100 mm、竖尺 50 mm，不再镜像。先检查卡座、支柱、天线扣头和机箱隔板的相对位置。
-- [加工与装配说明](hardware/assembly/assembly.zh-CN.md)包含板边、定位孔、钢网与装配要求。配套提供 [BOM](hardware/assembly/BOM.csv)、[坐标](hardware/assembly/positions.csv)、[STEP](hardware/assembly/assembly_mechanical.step) 和 [Gerber 与钻带](hardware/gerber/)。
-- [离线测点图](docs/test-points.html)下载后用浏览器打开。可配合 [206 端点实测表](verification/continuity.csv)、[主板 100 脚对照](verification/slot.csv)和[卡端 80 脚对照](verification/card.csv)记录结果。标题中的“实测”列留空，供测量者填写。
+| 手头有 | 建议从这里开始 |
+| --- | --- |
+| A1126 卡或 Late 2005 主机 | [七页核对图](docs/print-1to1.pdf)按 A4 单面、100% 实际大小打印，无需再镜像。确认横尺 100 mm、竖尺 50 mm 后，再核对连接器、支柱和天线空间。 |
+| 原装 Runway 转接板 | 下载[测点图](docs/test-points.html)后用浏览器打开。断电分板，填写 [206 端点实测表](verification/continuity.csv)，通过[测量表单](https://github.com/ZYV5ge/PowerMac-G5-Runway/issues/new?template=measurement.yml)分享结果。 |
+| KiCad 9 | 下载[完整源码和最新文档](https://github.com/ZYV5ge/PowerMac-G5-Runway/archive/refs/heads/main.zip)，解压后打开[工程](hardware/kicad/runway_replica.kicad_pro)。保留同目录的符号、封装和模型库。 |
+| 板厂或装配条件 | 先看[加工与装配说明](hardware/assembly/assembly.zh-CN.md)，配合 [BOM](hardware/assembly/BOM.csv)、[坐标](hardware/assembly/positions.csv)、[STEP](hardware/assembly/assembly_mechanical.step) 和 [Gerber 与钻带](hardware/gerber/)复核工艺。 |
 
-## 当前判断
+## 规格和验证进度
+
+仅提供 H28。**板间合高为 2.80 mm，PCB 标称厚度为 1.00 mm。** 四层板，外形 58.32 × 59.60 mm。请分清 [J1 主板侧 100 个触点](verification/slot.csv)和 [J2 卡侧 80 个端子](verification/card.csv)。例如 J1 的 77 脚默认悬空，J2 的 77 脚接地。
 
 KiCad 9.0.2 保存的 ERC、DRC、未连接和图板一致性检查均无报错。制板数据导体重建得到 206 个端点、89 组连接。文件互相一致，原装板内层接法仍有盲区。
 
@@ -32,6 +38,8 @@ KiCad 9.0.2 保存的 ERC、DRC、未连接和图板一致性检查均无报错�
 
 ## 欢迎帮助验证
 
-尤其需要原装板断电通断值、主板具体修订号、连接器实物料号与支柱高度。请阅读[如何提交测量结果](CONTRIBUTING.md)，隐去序列号、MAC 地址等个人信息。
+尤其需要原装板 77、81 对地和 77 对 43 的断电阻值、主板修订号、连接器实物料号与支柱高度。请阅读[如何提交测量结果](CONTRIBUTING.md)，隐去序列号、MAC 地址等个人信息。
 
-项目维护者为 [@ZYV5ge](https://github.com/ZYV5ge)，独立复刻，与苹果公司无隶属关系。硬件采用 CERN-OHL-S-2.0，允许商用。对外提供改版成品时，须按许可证向接收者提供相应完整设计源文件或告知其获取位置。软件采用 MIT，文档采用 CC BY 4.0。[完整许可说明](LICENSE.md)
+[创作来源](CREDITS.md) · [版本历史](CHANGELOG.md) · [实测反馈](https://github.com/ZYV5ge/PowerMac-G5-Runway/issues/new?template=measurement.yml)
+
+本项目为独立复刻，与苹果公司无隶属关系。硬件采用 CERN-OHL-S-2.0，允许商用。对外提供改版成品时，须按许可证向接收者提供相应完整设计源文件或告知其获取位置。软件采用 MIT，文档采用 CC BY 4.0。[完整许可说明](LICENSE.md)
