@@ -1,4 +1,4 @@
-# What v0.8 verifies
+# What v0.9 verifies
 
 This is an engineering review of the **H28** revision. No sample has been powered or fitted. The original carrier, the reconstructed design and the host logic board are three different sources of evidence.
 
@@ -11,7 +11,9 @@ This is an engineering review of the **H28** revision. No sample has been powere
 | Connectivity | 206 endpoints across 89 groups, including 26 singletons. Two optical fiducials excluded | [Expected nets](../verification/copper.json), [reconstructed groups](../verification/endpoints.csv) |
 | Regeneration | Saved fills and a fresh refill both reproduced 10 plots plus the drill file after excluding dates | [Release checks](../tools/README.md) |
 
-The original review reconstructed conductors from plots and plated drills. The included Python check compares the saved tables, X2 attributes, coordinates, drills, optional links and saved reports. It does not repeat the full reconstruction or invoke KiCad. Rerun ERC, DRC, schematic parity and CAM review whenever you change the project.
+The v0.9 review reconstructed conductors from plots and plated drills. The included Python check compares the saved tables, X2 attributes, coordinates, drills, optional links and saved reports. It does not repeat the full reconstruction or invoke KiCad. Rerun ERC, DRC, schematic parity and CAM review whenever you change the project.
+
+Build A and the temporary B variant passed ERC, DRC and schematic parity. Both reproduced the same plots, drill data and placement coordinates. See the [v0.9 review](review.zh-CN.md) for simulation assumptions, DFM flags and measurements still needed. The photo studies below were carried forward after verifying unchanged conductors and drills.
 
 ## Clock and USB
 
@@ -41,7 +43,7 @@ A heuristic checker reported 7 errors, 22 warnings and 14 information items, sco
 
 ## Open questions
 
-| Logic-board slot | v0.8 destination | Remaining check |
+| Logic-board slot | v0.9 destination | Remaining check |
 | --- | --- | --- |
 | 76 / 78 | J1.F13 to J2.75 / J1.F12 to J2.73 | Proposed D− / D+. Trace both paths independently to known host-side endpoints |
 | 77 | J1.B12 to R4.1 only | Determine whether 77 can be tied to ground. Check for a relationship to slot 43 |

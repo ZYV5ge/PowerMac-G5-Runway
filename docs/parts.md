@@ -1,8 +1,8 @@
 # Runway assembly and original parts
 
-[Project home](../README.md) · [简体中文](parts.zh-CN.md) · [Original front](https://i.imgur.com/OChKQ7b.jpg) · [Original rear](https://i.imgur.com/DJJLsti.jpg) · [Download 3D model (GLB)](https://raw.githubusercontent.com/ZYV5ge/PowerMac-G5-Runway/main/docs/runway-h28.glb) · [Mechanical STEP](../hardware/assembly/assembly_mechanical.step)
+[Project home](../README.md) · [简体中文](parts.zh-CN.md) · [Original front](https://i.imgur.com/OChKQ7b.jpg) · [Original rear](https://i.imgur.com/DJJLsti.jpg) · [Download 3D model (GLB)](runway-h28.glb) · [Mechanical STEP](../hardware/assembly/assembly_mechanical.step)
 
-**Power Mac G5 Late 2005 · 820-1830-A · v0.8 H28**  
+**Power Mac G5 Late 2005 · 820-1830-A · v0.9 H28**  
 The replica has seven planned placements on the front, J2 and C1–C6. **Leave R1–R4 empty.** The six original capacitances and the factory population of R1 and R2 remain unknown. For unpowered review only. Fit and function have yet to be tested.
 
 ![Complete front assembly of the adapter with the socket, six capacitors and two posts](assembly.png)
@@ -11,11 +11,11 @@ The replica has seven planned placements on the front, J2 and C1–C6. **Leave R
 
 Hold the adapter front up with the fingers down. The [board marking](https://i.imgur.com/OChKQ7b.jpg) reads 820-1830-A. The [parts listing](https://www.macpartstore.com/product/922-7152-runway-card-power-mac-g5-late-2005-820-1830-a-630-7054/) cross-references 922-7152 and 630-7054. The [service manual, p. 146](https://www.macdat.net/files/pdf/apple/servicesource/powermac_g5_late2005.pdf#page=146) shows an earlier revision. The Q63 host schematic cannot establish the production adapter's BOM.
 
-| Reference and location | Evidence on the original 820-1830-A | v0.8 H28 design choice |
+| Reference and location | Evidence on the original 820-1830-A | v0.9 H28 build A |
 | --- | --- | --- |
 | C5 · first down the right of J2 | Body visible, value unknown | 1 µF, main rail |
 | C2 · second | Body visible, value unknown | 1 µF, main rail |
-| C1 · third | Body visible, value unknown, see dates below | **10 µF**, main rail |
+| C1 · third | Body visible, value unknown, see dates below | **1 µF**, main rail |
 | C3 · fourth | Body visible, value unknown | 1 µF, main rail |
 | C4 · fifth | Body visible, value unknown | 1 µF, main rail |
 | C6 · left of R1 | Body visible, value unknown | 1 µF, separate Bluetooth rail at J2.79 |
@@ -30,9 +30,11 @@ Hold the adapter front up with the fingers down. The [board marking](https://i.i
 
 ![Socket detail with five capacitors to its right, C6, R1 and SDF2 to its lower left](components.png)
 
-Trial parts are EIA 0402, X5R, ±20%. The replica uses [Würth 885012105020](https://www.we-online.com/components/products/datasheet/885012105020.pdf) for C1 (6.3 V) and [885012105012](https://www.we-online.com/components/products/datasheet/885012105012.pdf) for C2–C6 (10 V). These are capacitor ratings. The production host's Bluetooth supply voltage is still unknown.
+A uses six [Würth 885012105012](https://www.we-online.com/components/products/datasheet/885012105012.pdf) 1 µF 10 V X5R ±20% capacitors. [B](../hardware/assembly/alternate-B/README.md) substitutes [885012205037](https://www.we-online.com/components/products/datasheet/885012205037.pdf) 100 nF 16 V X7R ±10% at C1–C5 only. Both use EIA 0402 lands.
 
 ## Can the original capacitances be identified?
+
+The 10 µF discussed below was the v0.8 trial choice. It is absent from both v0.9 variants.
 
 **No factory parts list, carrier schematic or credible set of isolated measurements was located for these six positions.** The photos support the placements. Body colour cannot give capacitance. The date matters for C1.
 
@@ -66,14 +68,14 @@ band40, band50 and band60 are apparent widths of the ceramic-coloured band. For 
 ## What would resolve this?
 
 1. Disconnect the original adapter from all power, the host, A1126 and chassis. Photograph the revision and both resistor sites from above and at a low angle under magnification. Look for a raised body. Record pad-to-pad resistance and shorted probe resistance. Exclude parallel paths through posts, chassis or copper. A continuity beep cannot identify a 0 Ω part.
-2. In the replica C1–C5 share a rail and total a nominal 14 µF. A combined reading cannot resolve five values. C6 has its own rail. Check the original topology first. Where rework is permitted, a qualified technician can isolate at least one end of each part and record individual LCR readings, test frequency, AC level and DC bias. Allow for tolerance and ageing. [Capacitance measurement reference](https://www.keysight.com/blogs/en/tech/educ/capacitance-measurement)
+2. In the replica C1–C5 share a rail and total a nominal 5 µF in A or 0.5 µF in B. A combined reading cannot resolve five values. C6 has its own rail. Check the original topology first. Where rework is permitted, a qualified technician can isolate at least one end of each part and record individual LCR readings, test frequency, AC level and DC bias. Allow for tolerance and ageing. [Capacitance measurement reference](https://www.keysight.com/blogs/en/tech/educ/capacitance-measurement)
 3. [Report a measurement](https://github.com/ZYV5ge/PowerMac-G5-Runway/issues/new?template=measurement.yml) with the revision, reference and test conditions. Omit serial numbers and MAC addresses. Oblique macro photos alone are useful if the board must remain intact.
 
 ## Placement, bare PCB and rear assembly
 
 ![Green capacitor sites and four empty resistor sites in orange](placement.png)
 
-R1 and R2 were marked DNP in the early v0.3 and v0.4 replica schematics. v0.5 removed their four stencil apertures while retaining the copper pads. v0.8 has 92 paste apertures, 80 for J2 and 12 for the six capacitors. The rear has no SMT placements.
+R1 and R2 were marked DNP in the early v0.3 and v0.4 replica schematics. v0.5 removed their four stencil apertures while retaining the copper pads. v0.9 has 92 paste apertures, 80 for J2 and 12 for the six capacitors. The rear has no SMT placements.
 
 ![Unpopulated front and rear from the Gerbers](board.png)
 ![Assembled rear showing the post tails and edge contacts](underside.png)

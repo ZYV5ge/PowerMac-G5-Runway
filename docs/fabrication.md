@@ -24,7 +24,7 @@ Small R1–R4 silkscreen strokes are about 0.144 mm from the pad openings and th
 ## Parts and fit
 
 - J2 candidate **24 5602 080 031 829 H+** is a 0.4 mm pitch, 80-position receptacle. The footprint has two columns 4.50 mm apart, 1.00 × 0.23 mm lands and two locator holes. The H28 designation refers to the 2.80 mm nominal gap between mated boards. The original card plug and mating force remain unknown.
-- C1 is a proposed 10 µF 0402 capacitor. C2–C6 are proposed 1 µF 0402 parts. These values are estimates. C6 belongs to the independent Bluetooth supply. The proposed 0.10 mm stencil needs trial validation.
+- A fits six 1 µF 0402 capacitors. Alternate B substitutes 100 nF each at C1–C5. C6 stays at 1 µF on its separate Bluetooth rail. Verify the 0.10 mm trial stencil, paste release and joint quality.
 - Use the [parts list](../hardware/assembly/BOM.csv) and [coordinates](../hardware/assembly/positions.csv) together. Confirm origin, rotation and pin 1 before machine placement. **R1–R4 are unpopulated and have no paste.** R1 and R2 affect mechanical grounding, R3 and R4 select ground for 81 and 77 respectively.
 - The STEP model omits the actual A1126, housing, antenna cables, adhesive and solder. Standoff dimensions are provisional. Do not pull the card into place with screws. Check both shoulders, two antenna snaps, cable bend space, the divider and nearby DIMM.
 - Check the disconnected, unpowered replica with the [worksheet](../verification/continuity.csv). Verify isolation of the two supply nets from one another and ground, plus both jumper gaps. Recheck grounding with hardware installed. Do not power up on the strength of these file checks.

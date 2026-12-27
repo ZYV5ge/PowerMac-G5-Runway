@@ -1,8 +1,8 @@
 # Runway 装配图与原装板对照
 
-[中文首页](../README.zh-CN.md) · [English](parts.md) · [原装板正面](https://i.imgur.com/OChKQ7b.jpg) · [原装板背面](https://i.imgur.com/DJJLsti.jpg) · [下载三维模型 GLB](https://raw.githubusercontent.com/ZYV5ge/PowerMac-G5-Runway/main/docs/runway-h28.glb) · [机械 STEP](../hardware/assembly/assembly_mechanical.step)
+[中文首页](../README.zh-CN.md) · [English](parts.md) · [原装板正面](https://i.imgur.com/OChKQ7b.jpg) · [原装板背面](https://i.imgur.com/DJJLsti.jpg) · [下载三维模型 GLB](runway-h28.glb) · [机械 STEP](../hardware/assembly/assembly_mechanical.step)
 
-**Power Mac G5 Late 2005 · 820-1830-A · v0.8 H28**  
+**Power Mac G5 Late 2005 · 820-1830-A · v0.9 H28**  
 复刻板正面计划贴装 7 件，分别为 J2 母座和 C1 至 C6。**R1 至 R4 均留空**。原装板的六颗电容容量及 R1、R2 的出厂装配状态尚未查实。本版仅供断电核对，不能据图直接投产或上电。
 
 ![复刻转接板正面完整装配效果，含母座、六颗电容和两根支柱](assembly.png)
@@ -11,11 +11,11 @@
 
 正面朝上，金手指朝下。对照的是[照片上标有 820-1830-A 的转接板](https://i.imgur.com/OChKQ7b.jpg)。[零件目录](https://www.macpartstore.com/product/922-7152-runway-card-power-mac-g5-late-2005-820-1830-a-630-7054/)将其与 922-7152、630-7054 对应。[维修手册第 146 页](https://www.macdat.net/files/pdf/apple/servicesource/powermac_g5_late2005.pdf#page=146)展示的是较早修订，主板 Q63 图纸也不能提供 A 版转接板的逐件用料。
 
-| 位号和位置 | 原装 820-1830-A 的可见证据 | v0.8 H28 的设计选择 |
+| 位号和位置 | 原装 820-1830-A 的可见证据 | v0.9 H28 的设计选择（A） |
 | --- | --- | --- |
 | C5 · J2 右侧第 1 颗 | 有器件，容量未知 | 1 µF，主电源 |
 | C2 · 第 2 颗 | 有器件，容量未知 | 1 µF，主电源 |
-| C1 · 第 3 颗 | 有器件，容量未知，见下方年代核对 | **10 µF**，主电源 |
+| C1 · 第 3 颗 | 有器件，容量未知，见下方年代核对 | **1 µF**，主电源 |
 | C3 · 第 4 颗 | 有器件，容量未知 | 1 µF，主电源 |
 | C4 · 第 5 颗 | 有器件，容量未知 | 1 µF，主电源 |
 | C6 · R1 左侧 | 有器件，容量未知 | 1 µF，独立蓝牙电源，接 J2.79 |
@@ -30,11 +30,11 @@
 
 ![母座局部，右侧五颗电容，左下方为 C6、R1 和 SDF2](components.png)
 
-复刻试配器件采用英制 0402、X5R、±20%。C1 选用 [Würth 885012105020](https://www.we-online.com/components/products/datasheet/885012105020.pdf)（6.3 V），其余五颗选用 [885012105012](https://www.we-online.com/components/products/datasheet/885012105012.pdf)（10 V）。耐压是器件规格，量产主板的蓝牙电压仍待测。
+默认 A 六颗均为 [Würth 885012105012](https://www.we-online.com/components/products/datasheet/885012105012.pdf)，1 µF、10 V、X5R、±20%。[备选 B](../hardware/assembly/alternate-B/README.md) 仅将 C1–C5 换成 [Würth 885012205037](https://www.we-online.com/components/products/datasheet/885012205037.pdf)，0.1 µF、16 V、X7R、±10%。两种均为英制 0402，共用焊盘。见[资料查证](oem-search.zh-CN.md)。
 
 ## 六颗电容的容量能查到吗？
 
-**目前没有找到能逐颗定值的原厂物料表、转接板电路图或隔离实测记录。** 照片可核对器件位置，颜色不能确定容量。尤其要谨慎看待 C1 的 10 µF。
+**目前没有找到能逐颗定值的原厂物料表、转接板电路图或隔离实测记录。** 照片可核对器件位置，颜色不能确定容量。v0.8 曾为 C1 试选 10 µF，v0.9 已移除此用料。
 
 - [太诱在 2006 年 10 月的公告](https://www.yuden.co.jp/en/news/category/upload/061002en.pdf)称，英制 0402（公制 1005，1.0 × 0.5 mm）的 4.7 µF 为行业首款。该公司早先的 10 µF 采用更大的英制 0603。
 - [韩国《电子新闻》2007 年 12 月的报道](https://www.etnews.com/200712050201)记录了三星电机宣布开发出公制 1005 的 10 µF 陶瓷电容。
@@ -66,14 +66,14 @@ band40、50、60 记录电容中段的表观色带宽度。从中心沿板面纵
 ## 怎样补足证据
 
 1. 完全断电，转接板与主板、A1126 和机箱分离。保留板号照片。先拍 R1、R2 的正面与低角度显微图，观察两端之间有无凸起本体。再记录两端阻值与表笔短接基线，排除支柱、机箱或铜路并联。蜂鸣不能证明装了 0 Ω。
-2. 复刻板上 C1 至 C5 并联，标称合计 14 µF。整组读数无法区分每一颗。C6 单接蓝牙支路。先在原装板上确认网络。仅在允许返修且具备条件时，由维修人员隔离器件至少一端，逐颗用 LCR 表记录频率、交流电平、直流偏压和读数。单次读数也要考虑容差和老化。[电容测量参考](https://www.keysight.com/blogs/en/tech/educ/capacitance-measurement)
+2. 复刻板上 C1 至 C5 并联，A 标称合计 5 µF，B 合计 0.5 µF。整组读数无法区分每一颗。C6 单接蓝牙支路。先在原装板上确认网络。仅在允许返修且具备条件时，由维修人员隔离器件至少一端，逐颗用 LCR 表记录频率、交流电平、直流偏压和读数。单次读数也要考虑容差和老化。[电容测量参考](https://www.keysight.com/blogs/en/tech/educ/capacitance-measurement)
 3. 请在[实测记录](https://github.com/ZYV5ge/PowerMac-G5-Runway/issues/new?template=measurement.yml)里注明板号、位号和测试条件，隐去序列号与 MAC 地址。没有返修条件时，清晰的斜视照片也有帮助。
 
 ## 贴装图、裸板与背面
 
 ![电容与电阻位置图，绿色为电容，橙色为留空的电阻位](placement.zh-CN.png)
 
-早期 v0.3、v0.4 复刻原理图已标注 R1、R2 不装，钢网仍有四个开口。v0.5 起去掉这四个锡膏开口，铜焊盘保留。v0.8 的钢网有 92 个开口，其中母座 80 个、六颗电容 12 个。背面不贴件。
+早期 v0.3、v0.4 复刻原理图已标注 R1、R2 不装，钢网仍有四个开口。v0.5 起去掉这四个锡膏开口，铜焊盘保留。v0.9 的钢网有 92 个开口，其中母座 80 个、六颗电容 12 个。背面不贴件。
 
 ![Gerber 绘制的正反面裸板](board.png)
 ![背面三维效果，显示支柱尾部与金手指](underside.png)
