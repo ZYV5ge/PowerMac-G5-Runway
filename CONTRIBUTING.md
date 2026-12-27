@@ -4,6 +4,10 @@ Use the [measurement form](https://github.com/ZYV5ge/PowerMac-G5-Runway/issues/n
 
 [提交实测表单](https://github.com/ZYV5ge/PowerMac-G5-Runway/issues/new?template=measurement.yml) · [其他问题](https://github.com/ZYV5ge/PowerMac-G5-Runway/issues/new)
 
+Start with the [illustrated original-board checklist](docs/original-board.md) for C1–C6, R1/R2, the Bluetooth pins and J2. Partial observations are welcome.
+
+原装板请参看[断电实测图表](docs/original-board.md)，欢迎只填写能核实的项目。
+
 Include the exact board revision. Original hardware measurements are especially valuable.
 
 | Record / 记录 | Include / 内容 |
@@ -18,4 +22,4 @@ High priority checks are original continuity at slots 76–81, whether 77 is rel
 
 特别欢迎核对 76 至 81 脚、77 与 43 的关系、卡端公座及 USB 线距。不要为了提交报告而短接、通电或强行扣合。请遮挡序列号与 MAC 地址，只上传可公开的照片。
 
-For design proposals, identify the source revision, include the reason and measurement evidence, and attach fresh KiCad ERC/DRC results. Regenerate all affected plots, manufacturing tables and print checks. Run `python3 tools/verify.py` on the v0.8 reference first. Identify the expected changes for later revisions. Contribute only material you can share under the applicable [project licenses](LICENSE.md).
+For design proposals, identify the source revision, include the reason and measurement evidence, and attach fresh KiCad ERC/DRC results. Regenerate all affected plots, manufacturing tables and print checks. Run `python3 tools/verify.py` on the v0.9 reference first. Identify the expected changes for later revisions. Contribute only material you can share under the applicable [project licenses](LICENSE.md).

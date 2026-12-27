@@ -1,17 +1,19 @@
 # Power Mac G5 Runway 无线转接板复刻
 
-[English](README.md) · [下载 v0.8 H28](https://github.com/ZYV5ge/PowerMac-G5-Runway/releases/tag/v0.8-H28) · [原理图](docs/schematic.pdf) · [1:1 打印图](docs/print-1to1.pdf) · [提交实测结果](https://github.com/ZYV5ge/PowerMac-G5-Runway/issues/new?template=measurement.yml)
+[English](README.md) · [下载 v0.9 H28](https://github.com/ZYV5ge/PowerMac-G5-Runway/releases/tag/v0.9-H28) · [v0.9 核查报告](docs/review.zh-CN.md) · [原厂图纸检索](docs/oem-search.zh-CN.md) · [原理图](docs/schematic.pdf) · [1:1 打印图](docs/print-1to1.pdf) · [提交实测结果](https://github.com/ZYV5ge/PowerMac-G5-Runway/issues/new?template=measurement.yml)
 
 手上有 **A1126 无线组合卡**，却缺少连接主板的转接板？本项目复刻 **Power Mac G5 Late 2005**（PowerMac11,2）使用的 Runway 转接板，目标板号为 **820-1830-A / 922-7152**。
 
 **[ZYV5ge](https://github.com/ZYV5ge) 发起并维护** · [Claude Code](https://github.com/claude) 和 [OpenAI Codex](https://github.com/codex) 参与创作 · [分工与版本对照](CREDITS.md)
 
 > [!WARNING]
-> **v0.8 H28 尚未实机验证，目前只供断电核对。** R1 至 R4 全部空焊。蓝牙供电、USB 极性和连接器配合仍待实测。尚未试插、上电或进行无线功能与整机 EMC 测试。
+> **v0.9 H28 尚未实机验证，目前只供断电核对。** R1 至 R4 全部空焊。蓝牙供电、USB 极性和连接器配合仍待实测。尚未试插、上电或进行无线功能与整机 EMC 测试。
 
-[**原装板和复刻板逐件对照**](docs/parts.zh-CN.md) · [元器件装配图](docs/placement.zh-CN.png) · [正反面裸板](docs/board.png) · [装配背面](docs/underside.png) · [三维模型 GLB](https://raw.githubusercontent.com/ZYV5ge/PowerMac-G5-Runway/main/docs/runway-h28.glb) · [STEP](hardware/assembly/assembly_mechanical.step)
+[**原装板和复刻板逐件对照**](docs/parts.zh-CN.md) · [元器件装配图](docs/placement.zh-CN.png) · [正反面裸板](docs/board.png) · [装配背面](docs/underside.png) · [三维模型 GLB](docs/runway-h28.glb) · [STEP](hardware/assembly/assembly_mechanical.step)
 
-![v0.8 H28 转接板完整装配效果，含母座、六颗电容和两根支柱](docs/assembly.png)
+![v0.9 H28 转接板完整装配效果，含母座、六颗电容和两根支柱](docs/assembly.png)
+
+**手上有原装 820-1830-A 吗？** 欢迎提供一项读数或一张照片。见[电容、电阻、蓝牙和母座的断电核对清单](docs/original-board.md)及[实测表单](https://github.com/ZYV5ge/PowerMac-G5-Runway/issues/new?template=measurement.yml)。无需拆焊。
 
 ## 板上装什么
 
@@ -19,7 +21,7 @@
 
 ![正面装配图，标出六颗电容和四组空焊盘](docs/placement.zh-CN.png)
 
-**C1 的 10 µF 和 C2 至 C6 各 1 µF 都是复刻试配值。** 六颗电容的原装容量、R1 和 R2 的原厂装配状态仍待确认。详见[原板照片坐标、各位号对照和 C1 的年代核对](docs/parts.zh-CN.md)。
+**v0.9 H28 工程版只维护一份 PCB。** [主方案 A](hardware/assembly/BOM.csv)用六颗 1 µF。[备选 B](hardware/assembly/alternate-B/README.md)仅把 C1–C5 换成各 0.1 µF，C6 仍为 1 µF。两套物料和坐标分别配对使用。原装容量及 R1、R2 的装配状态尚待确认。见[原装板逐件对照](docs/parts.zh-CN.md)。
 
 <details>
 <summary>展开查看正反面裸板图、母座局部及装配背面</summary>
@@ -38,7 +40,7 @@
 | --- | --- |
 | A1126 卡或 Late 2005 主机 | [七页核对图](docs/print-1to1.pdf)按 A4 单面、100% 实际大小打印，无需再镜像。确认横尺 100 mm、竖尺 50 mm 后，再核对连接器、支柱和天线空间。 |
 | 原装 Runway 转接板 | 下载[测点图](docs/test-points.html)后用浏览器打开。断电分板，填写 [206 端点实测表](verification/continuity.csv)，通过[测量表单](https://github.com/ZYV5ge/PowerMac-G5-Runway/issues/new?template=measurement.yml)分享结果。 |
-| KiCad 9 | 下载[完整源码和最新文档](https://github.com/ZYV5ge/PowerMac-G5-Runway/archive/refs/heads/main.zip)，解压后打开[工程](hardware/kicad/runway_replica.kicad_pro)。保留同目录的符号、封装和模型库。 |
+| KiCad 9 | 解压 [v0.9 下载包](https://github.com/ZYV5ge/PowerMac-G5-Runway/releases/tag/v0.9-H28)，打开[工程](hardware/kicad/runway_replica.kicad_pro)。保留同目录的符号、封装和模型库。 |
 | 板厂或装配条件 | 先看[加工与装配说明](hardware/assembly/assembly.zh-CN.md)，配合 [BOM](hardware/assembly/BOM.csv)、[坐标](hardware/assembly/positions.csv)、[STEP](hardware/assembly/assembly_mechanical.step) 和 [Gerber 与钻带](hardware/gerber/)复核工艺。 |
 
 ## 规格和验证进度

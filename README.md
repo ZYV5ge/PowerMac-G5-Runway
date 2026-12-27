@@ -1,6 +1,6 @@
 # Power Mac G5 Runway
 
-[简体中文](README.zh-CN.md) · [Download v0.8 H28](https://github.com/ZYV5ge/PowerMac-G5-Runway/releases/tag/v0.8-H28) · [Schematic](docs/schematic.pdf) · [1:1 print sheets](docs/print-1to1.pdf) · [Report a measurement](https://github.com/ZYV5ge/PowerMac-G5-Runway/issues/new?template=measurement.yml)
+[简体中文](README.zh-CN.md) · [Download v0.9 H28](https://github.com/ZYV5ge/PowerMac-G5-Runway/releases/tag/v0.9-H28) · [v0.9 review (中文)](docs/review.zh-CN.md) · [OEM records (中文)](docs/oem-search.zh-CN.md) · [Schematic](docs/schematic.pdf) · [1:1 print sheets](docs/print-1to1.pdf) · [Report a measurement](https://github.com/ZYV5ge/PowerMac-G5-Runway/issues/new?template=measurement.yml)
 
 Have an **A1126 AirPort Extreme / Bluetooth card** but no adapter? This project reconstructs the **820-1830-A / 922-7152** carrier that fits between the card and a **Late 2005 Power Mac G5** (PowerMac11,2) logic board.
 
@@ -9,9 +9,11 @@ Have an **A1126 AirPort Extreme / Bluetooth card** but no adapter? This project 
 > [!WARNING]
 > **Untested prototype. For unpowered review only.** Keep R1–R4 unpopulated. The Bluetooth supply, USB polarity and connector fit still need physical measurements. No system or EMC tests have been run.
 
-[**Original vs replica**](docs/parts.md) · [Placement drawing](docs/placement.png) · [Bare PCB](docs/board.png) · [Rear view](docs/underside.png) · [3D model (GLB)](https://raw.githubusercontent.com/ZYV5ge/PowerMac-G5-Runway/main/docs/runway-h28.glb) · [STEP](hardware/assembly/assembly_mechanical.step)
+[**Original vs replica**](docs/parts.md) · [Placement drawing](docs/placement.png) · [Bare PCB](docs/board.png) · [Rear view](docs/underside.png) · [3D model (GLB)](docs/runway-h28.glb) · [STEP](hardware/assembly/assembly_mechanical.step)
 
-![Assembled v0.8 H28 carrier with the socket, six capacitors and two posts](docs/assembly.png)
+![Assembled v0.9 H28 carrier with the socket, six capacitors and two posts](docs/assembly.png)
+
+**Have an original 820-1830-A?** A single measurement or photo can help. See the [unpowered checks for C1–C6, R1/R2, Bluetooth and J2](docs/original-board.md) and the [measurement form](https://github.com/ZYV5ge/PowerMac-G5-Runway/issues/new?template=measurement.yml). Please leave parts in place.
 
 ## What goes on the board?
 
@@ -19,12 +21,12 @@ The carrier has **seven SMT placements** on the front. J2 takes the A1126. Besid
 
 ![Capacitor and resistor placement, front side](docs/placement.png)
 
-**10 µF for C1 and 1 µF each for C2–C6 are trial values.** The original capacitances and the factory population of R1 and R2 remain unknown. See the [original photo coordinates, component comparison and evidence for C1](docs/parts.md).
+**v0.9 H28 engineering sample.** [Build A](hardware/assembly/BOM.csv) uses six 1 µF capacitors. [Alternate B](hardware/assembly/alternate-B/README.md) changes C1–C5 to 100 nF each and keeps C6 at 1 µF. Use one matched BOM and placement list per build. [Original values and R1/R2 population](docs/parts.md) remain unverified.
 
 <details>
 <summary>See the bare PCB, socket detail and assembled rear</summary>
 
-![Front and rear of the unpopulated Runway H28 board, rendered from the v0.8 manufacturing layers](docs/board.png)
+![Front and rear of the unpopulated Runway H28 board, rendered from the v0.9 manufacturing layers](docs/board.png)
 
 ![J2, the five main rail capacitors and C6 beside R1](docs/components.png)
 
@@ -38,14 +40,14 @@ The carrier has **seven SMT placements** on the front. J2 takes the A1126. Besid
 | --- | --- |
 | An A1126 or a Late 2005 G5 | Print [seven A4 sheets](docs/print-1to1.pdf) at **100%**, without mirroring. Check the 100 mm and 50 mm rulers before comparing the connector, posts and antenna clearance. |
 | An original Runway adapter | Save the [test-point viewer](docs/test-points.html) locally. Record the [unpowered readings](verification/continuity.csv) and [share your results](https://github.com/ZYV5ge/PowerMac-G5-Runway/issues/new?template=measurement.yml). J1 slot numbers differ from J2 pin numbers. |
-| A KiCad workstation | Download the [complete source tree](https://github.com/ZYV5ge/PowerMac-G5-Runway/archive/refs/heads/main.zip). Open [the project](hardware/kicad/runway_replica.kicad_pro) in KiCad 9 with the local libraries and models intact. |
+| A KiCad workstation | Extract the [KiCad package](https://github.com/ZYV5ge/PowerMac-G5-Runway/releases/tag/v0.9-H28). Open [the project](hardware/kicad/runway_replica.kicad_pro) in KiCad 9 with the local libraries and models intact. |
 | A fabrication or assembly question | Read the [CAM review](docs/fabrication.md) alongside the [BOM](hardware/assembly/BOM.csv), [placements](hardware/assembly/positions.csv), [STEP](hardware/assembly/assembly_mechanical.step) and [Gerbers](hardware/gerber/). |
 
 ## Target and dimensions
 
 Compatibility with other generations of Power Mac G5 has not been assessed.
 
-| Part | v0.8 H28 |
+| Part | v0.9 H28 |
 | --- | --- |
 | PCB | 58.32 × 59.60 mm, 4 layers, **1.00 mm** nominal finished thickness |
 | J1 | 100 edge contacts, 50 per face, 0.80 mm pitch |
