@@ -1,0 +1,233 @@
+{
+  "analysis": "emc",
+  "schema": "1.4.0",
+  "summary": {
+    "total_findings": 43,
+    "categories_checked": 8,
+    "active": 43,
+    "suppressed": 0,
+    "by_severity": {
+      "error": 7,
+      "warning": 22,
+      "info": 14
+    },
+    "emc_risk_score": 0
+  },
+  "items": [
+    {
+      "rule": "GP-001",
+      "severity": "error",
+      "description": "Signal has significant reference plane gap"
+    },
+    {
+      "rule": "GP-001",
+      "severity": "warning",
+      "description": "Signal has partial reference plane gap"
+    },
+    {
+      "rule": "GP-001",
+      "severity": "warning",
+      "description": "Signal has partial reference plane gap"
+    },
+    {
+      "rule": "GP-001",
+      "severity": "warning",
+      "description": "Signal has partial reference plane gap"
+    },
+    {
+      "rule": "IO-001",
+      "severity": "info",
+      "description": "No EMC filtering near J2"
+    },
+    {
+      "rule": "IO-001",
+      "severity": "info",
+      "description": "No EMC filtering near J1"
+    },
+    {
+      "rule": "IO-002",
+      "severity": "info",
+      "description": "Insufficient ground pins on J1"
+    },
+    {
+      "rule": "CK-001",
+      "severity": "warning",
+      "description": "Clock CLKRUN# on outer layer"
+    },
+    {
+      "rule": "CK-001",
+      "severity": "warning",
+      "description": "Clock PCICLK on outer layer"
+    },
+    {
+      "rule": "CK-003",
+      "severity": "warning",
+      "description": "Clock PCICLK routed near connector J2"
+    },
+    {
+      "rule": "CK-003",
+      "severity": "warning",
+      "description": "Clock CLKRUN# routed near connector J2"
+    },
+    {
+      "rule": "CK-003",
+      "severity": "warning",
+      "description": "Clock CLKRUN# routed near connector J1"
+    },
+    {
+      "rule": "SU-001",
+      "severity": "error",
+      "description": "Adjacent signal layers: F.Cu, In1.Cu"
+    },
+    {
+      "rule": "SU-001",
+      "severity": "error",
+      "description": "Adjacent signal layers: In1.Cu, In2.Cu"
+    },
+    {
+      "rule": "SU-001",
+      "severity": "error",
+      "description": "Adjacent signal layers: In2.Cu, B.Cu"
+    },
+    {
+      "rule": "EE-001",
+      "severity": "info",
+      "description": "Board cavity resonance frequencies"
+    },
+    {
+      "rule": "BE-002",
+      "severity": "warning",
+      "description": "Incomplete ground pour at board edges"
+    },
+    {
+      "rule": "RP-001",
+      "severity": "error",
+      "description": "Missing stitching via at layer transition: CLKRUN#"
+    },
+    {
+      "rule": "RP-001",
+      "severity": "info",
+      "description": "Missing stitching via at layer transition: AD0"
+    },
+    {
+      "rule": "RP-001",
+      "severity": "info",
+      "description": "Missing stitching via at layer transition: AD2"
+    },
+    {
+      "rule": "RP-001",
+      "severity": "warning",
+      "description": "Missing stitching via at layer transition: AD4"
+    },
+    {
+      "rule": "RP-001",
+      "severity": "info",
+      "description": "Missing stitching via at layer transition: AD6"
+    },
+    {
+      "rule": "RP-001",
+      "severity": "info",
+      "description": "Missing stitching via at layer transition: ROM_OE#"
+    },
+    {
+      "rule": "RP-001",
+      "severity": "info",
+      "description": "Missing stitching via at layer transition: CBE0#"
+    },
+    {
+      "rule": "RP-001",
+      "severity": "info",
+      "description": "Missing stitching via at layer transition: AD9"
+    },
+    {
+      "rule": "RP-001",
+      "severity": "warning",
+      "description": "Missing stitching via at layer transition: AD11"
+    },
+    {
+      "rule": "RP-001",
+      "severity": "info",
+      "description": "Missing stitching via at layer transition: DEVSEL#"
+    },
+    {
+      "rule": "RP-001",
+      "severity": "warning",
+      "description": "Missing stitching via at layer transition: STOP#"
+    },
+    {
+      "rule": "RP-001",
+      "severity": "info",
+      "description": "Missing stitching via at layer transition: TRDY#"
+    },
+    {
+      "rule": "RP-001",
+      "severity": "warning",
+      "description": "Missing stitching via at layer transition: FRAME#"
+    },
+    {
+      "rule": "RP-001",
+      "severity": "warning",
+      "description": "Missing stitching via at layer transition: AD16"
+    },
+    {
+      "rule": "RP-001",
+      "severity": "warning",
+      "description": "Missing stitching via at layer transition: AD18"
+    },
+    {
+      "rule": "RP-001",
+      "severity": "warning",
+      "description": "Missing stitching via at layer transition: PAR"
+    },
+    {
+      "rule": "RP-001",
+      "severity": "warning",
+      "description": "Missing stitching via at layer transition: AD20"
+    },
+    {
+      "rule": "RP-001",
+      "severity": "info",
+      "description": "Missing stitching via at layer transition: AD22"
+    },
+    {
+      "rule": "RP-001",
+      "severity": "warning",
+      "description": "Missing stitching via at layer transition: IDSEL"
+    },
+    {
+      "rule": "RP-001",
+      "severity": "info",
+      "description": "Missing stitching via at layer transition: AD24"
+    },
+    {
+      "rule": "RP-001",
+      "severity": "warning",
+      "description": "Missing stitching via at layer transition: AD26"
+    },
+    {
+      "rule": "RP-001",
+      "severity": "warning",
+      "description": "21+ nets missing stitching vias (truncated)"
+    },
+    {
+      "rule": "DP-003",
+      "severity": "error",
+      "description": "USB diff pair changes layers"
+    },
+    {
+      "rule": "DP-003",
+      "severity": "error",
+      "description": "USB diff pair changes layers"
+    },
+    {
+      "rule": "DP-004",
+      "severity": "warning",
+      "description": "USB diff pair on outer layer"
+    },
+    {
+      "rule": "DP-004",
+      "severity": "warning",
+      "description": "USB diff pair on outer layer"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "analysis": "sch",
+  "schema": "1.4.0",
+  "summary": {
+    "total_findings": 12,
+    "by_severity": {
+      "error": 0,
+      "warning": 4,
+      "info": 8
+    }
+  },
+  "items": [
+    {
+      "rule": "CG-AUD",
+      "severity": "info",
+      "description": "Connector J1: 5:1 signal-to-ground ratio"
+    },
+    {
+      "rule": "DC-DET",
+      "severity": "info",
+      "description": "Decoupling on +3V3"
+    },
+    {
+      "rule": "DC-DET",
+      "severity": "info",
+      "description": "Decoupling on +3V3_BT"
+    },
+    {
+      "rule": "DO-DET",
+      "severity": "info",
+      "description": "Decoupling coverage on +3V3"
+    },
+    {
+      "rule": "DO-DET",
+      "severity": "info",
+      "description": "Decoupling coverage on +3V3_BT"
+    },
+    {
+      "rule": "DS-002",
+      "severity": "warning",
+      "description": "No datasheets directory found (6/7 parts have MPNs). Sync datasheets before making pin-level claims."
+    },
+    {
+      "rule": "EP-AUD",
+      "severity": "info",
+      "description": "ESD audit J1 (generic): none coverage"
+    },
+    {
+      "rule": "EP-AUD",
+      "severity": "info",
+      "description": "ESD audit J2 (generic): none coverage"
+    },
+    {
+      "rule": "RS-001",
+      "severity": "warning",
+      "description": "+3V3 has no declared source"
+    },
+    {
+      "rule": "RS-001",
+      "severity": "warning",
+      "description": "+3V3_BT has no declared source"
+    },
+    {
+      "rule": "SS-002",
+      "severity": "warning",
+      "description": "Sourcing gap: 1/2 unique BOM lines have an MPN (50%). Populate before fab."
+    },
+    {
+      "rule": "LC-007",
+      "severity": "info",
+      "description": "Lifecycle audit not run — --lifecycle flag not passed"
+    }
+  ]
+}

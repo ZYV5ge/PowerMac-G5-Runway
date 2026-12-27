@@ -1,0 +1,29 @@
+{
+  "analysis": "ger",
+  "schema": "1.4.0",
+  "summary": {
+    "total_findings": 3,
+    "by_severity": {
+      "error": 0,
+      "warning": 3,
+      "info": 0
+    }
+  },
+  "items": [
+    {
+      "rule": "GR-002",
+      "severity": "warning",
+      "description": "Alignment: Width varies by 6.8mm across copper/edge layers"
+    },
+    {
+      "rule": "GR-002",
+      "severity": "warning",
+      "description": "Alignment: Height varies by 5.7mm across copper/edge layers"
+    },
+    {
+      "rule": "GR-004",
+      "severity": "warning",
+      "description": "F paste layer: 92 flashes vs 341 copper (27%)"
+    }
+  ]
+}
