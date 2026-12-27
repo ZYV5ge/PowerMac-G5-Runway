@@ -1,0 +1,50 @@
+name: Board measurements / 实物测量
+description: Report unpowered observations from an original board, A1126 card or replica. 提交断电测量记录。
+title: "[Measurement] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please report only measurements you can make with the hardware disconnected. Do not apply power, bridge pins or force a connector. Redact serial numbers and MAC addresses. Share only images you can publish.
+        
+        请在断电、分板状态下测量。不要通电、短接或强行扣合。遮挡序列号和 MAC 地址，只上传你有权公开的图片。
+  - type: dropdown
+    id: specimen
+    attributes:
+      label: Specimen / 测量对象
+      options:
+        - Original Runway adapter / 原装转接板
+        - Power Mac G5 Late 2005 logic board / 量产主板
+        - A1126 wireless card / 无线组合卡
+        - Replica / 复刻板
+        - Other / 其他
+    validations:
+      required: true
+  - type: input
+    id: revision
+    attributes:
+      label: Board number and revision / 板号及修订
+      description: Use the marking on the part or enter unknown. For replicas include the project version.
+      placeholder: "820-1830-A"
+    validations:
+      required: true
+  - type: textarea
+    id: method
+    attributes:
+      label: Method and orientation / 方法与方向
+      description: Include the instrument, units, probe or datum locations, viewing side and estimated uncertainty. 注明仪器、单位、测点或基准、板面和误差。
+      placeholder: "J1 slot 77 (B12) to a known ground, rear view, fingers down"
+    validations:
+      required: true
+  - type: textarea
+    id: results
+    attributes:
+      label: Observed values / 实测值
+      description: Record raw values, repeats and control readings. Distinguish J1 slot numbers from J2 contacts. 请将实测值和推断分开，标清 J1 和 J2。
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Photos and interpretation / 照片与判断
+      description: Optional. Mark uncertainties, component markings and any differences from the replica. 可选，请注明存疑处及与复刻板的差异。
