@@ -1,0 +1,21 @@
+Runway v0.9 H28 A isolated constant-current example, NO host recharge or card
+* 100 mA per rail for 1 us. Zero ESR/ESL. IC=3.3 V assumed.
+C1 main 0 1u IC=3.3
+C2 main 0 1u IC=3.3
+C3 main 0 1u IC=3.3
+C4 main 0 1u IC=3.3
+C5 main 0 1u IC=3.3
+Imain main 0 DC 0.1
+C6 bt 0 1u IC=3.3
+Ibt bt 0 DC 0.1
+.control
+set numdgt=12
+tran 1n 1.1u uic
+meas tran vmain find v(main) at=1u
+meas tran vbt find v(bt) at=1u
+let droop_main_mv=1000*(3.3-vmain)
+let droop_bt_mv=1000*(3.3-vbt)
+print droop_main_mv droop_bt_mv
+quit
+.endc
+.end

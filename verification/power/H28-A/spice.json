@@ -1,0 +1,155 @@
+{
+  "board": "H28-A",
+  "simulator": "ngspice-44.2",
+  "scope": "Targeted DC operating point tests. Ideal isolated AC capacitance test, no PDN frequency response. R1, R2, R3, R4 omitted. Unknown host, card and contact resistances excluded.",
+  "sha256": {
+    "schematic": "f9deaf45108c23eb986d01f5f703c2d0de73f34d1e9c10a393e794a2749259bc",
+    "pcb": "674ff26d3ab8a0e9973ffa4e079f9402f0d4b44f99cbf81b4d47f982441c91e3"
+  },
+  "summary": {
+    "pass": 5
+  },
+  "simulation_results": [
+    {
+      "status": "pass",
+      "test": "capacitance",
+      "cir_file": "capacitance.cir",
+      "log_file": "capacitance.log",
+      "expected": {
+        "wifi_uf": 5.0,
+        "bt_uf": 1.0
+      },
+      "simulated": {
+        "wifi_uf": 5.0,
+        "bt_uf": 1.0
+      },
+      "mismatched": [],
+      "returncode": 0,
+      "elapsed_s": 0.053
+    },
+    {
+      "status": "pass",
+      "test": "dc_wifi_only",
+      "cir_file": "dc_wifi_only.cir",
+      "log_file": "dc_wifi_only.log",
+      "expected": {
+        "wifi_fw_mv": 0.8212668090039055,
+        "bt_fw_mv": 0.0,
+        "return_mv": 0.0615921220206617,
+        "wifi_total_mv": 0.8828589310245671,
+        "bt_total_mv": 0.0615921220206617,
+        "wifi_pin_v": 3.2991171410689755,
+        "bt_pin_v": 3.299938407877979,
+        "wifi_ma": 100.0,
+        "bt_ma": 0.0
+      },
+      "simulated": {
+        "wifi_fw_mv": 0.821266809004,
+        "bt_fw_mv": 0.0,
+        "return_mv": 0.0615921220207,
+        "wifi_total_mv": 0.8828589310248,
+        "bt_total_mv": 0.06159212202084,
+        "wifi_pin_v": 3.299117141069,
+        "bt_pin_v": 3.299938407878,
+        "wifi_ma": 100.0,
+        "bt_ma": 9.201898653473e-12
+      },
+      "mismatched": [],
+      "returncode": 0,
+      "elapsed_s": 0.047
+    },
+    {
+      "status": "pass",
+      "test": "dc_bt_only",
+      "cir_file": "dc_bt_only.cir",
+      "log_file": "dc_bt_only.log",
+      "expected": {
+        "wifi_fw_mv": 0.0,
+        "bt_fw_mv": 1.3863483309140605,
+        "return_mv": 0.0615921220206617,
+        "wifi_total_mv": 0.0615921220206617,
+        "bt_total_mv": 1.4479404529347222,
+        "wifi_pin_v": 3.299938407877979,
+        "bt_pin_v": 3.298552059547065,
+        "wifi_ma": 0.0,
+        "bt_ma": 100.0
+      },
+      "simulated": {
+        "wifi_fw_mv": 0.0,
+        "bt_fw_mv": 1.38634833091,
+        "return_mv": 0.0615921220207,
+        "wifi_total_mv": 0.06159212202084,
+        "bt_total_mv": 1.447940452931,
+        "wifi_pin_v": 3.299938407878,
+        "bt_pin_v": 3.298552059547,
+        "wifi_ma": 1.58726963073e-11,
+        "bt_ma": 100.0
+      },
+      "mismatched": [],
+      "returncode": 0,
+      "elapsed_s": 0.048
+    },
+    {
+      "status": "pass",
+      "test": "dc_both",
+      "cir_file": "dc_both.cir",
+      "log_file": "dc_both.log",
+      "expected": {
+        "wifi_fw_mv": 0.8212668090039055,
+        "bt_fw_mv": 1.3863483309140605,
+        "return_mv": 0.1231842440413234,
+        "wifi_total_mv": 0.9444510530452289,
+        "bt_total_mv": 1.5095325749553838,
+        "wifi_pin_v": 3.2990555489469546,
+        "bt_pin_v": 3.2984904674250446,
+        "wifi_ma": 100.0,
+        "bt_ma": 100.0
+      },
+      "simulated": {
+        "wifi_fw_mv": 0.821266809004,
+        "bt_fw_mv": 1.38634833091,
+        "return_mv": 0.1231842440414,
+        "wifi_total_mv": 0.9444510530452,
+        "bt_total_mv": 1.509532574952,
+        "wifi_pin_v": 3.299055548947,
+        "bt_pin_v": 3.298490467425,
+        "wifi_ma": 100.0,
+        "bt_ma": 100.0
+      },
+      "mismatched": [],
+      "returncode": 0,
+      "elapsed_s": 0.057
+    },
+    {
+      "status": "pass",
+      "test": "dc_both_thin",
+      "cir_file": "dc_both_thin.cir",
+      "log_file": "dc_both_thin.log",
+      "expected": {
+        "wifi_fw_mv": 0.976149165229442,
+        "bt_fw_mv": 1.622819709776369,
+        "return_mv": 0.17035610961595524,
+        "wifi_total_mv": 1.1465052748453972,
+        "bt_total_mv": 1.7931758193923242,
+        "wifi_pin_v": 3.2988534947251544,
+        "bt_pin_v": 3.2982068241806073,
+        "wifi_ma": 100.0,
+        "bt_ma": 100.0
+      },
+      "simulated": {
+        "wifi_fw_mv": 0.9761491652287,
+        "bt_fw_mv": 1.62281970978,
+        "return_mv": 0.170356109616,
+        "wifi_total_mv": 1.146505274845,
+        "bt_total_mv": 1.793175819396,
+        "wifi_pin_v": 3.298853494725,
+        "bt_pin_v": 3.298206824181,
+        "wifi_ma": 99.99999999996,
+        "bt_ma": 99.99999999999
+      },
+      "mismatched": [],
+      "returncode": 0,
+      "elapsed_s": 0.041
+    }
+  ]
+}
