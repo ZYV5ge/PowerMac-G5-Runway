@@ -1,6 +1,6 @@
 # Sources and provenance
 
-The starting point was an earlier Runway replica project (rev 0.3 and v0.4). This release carries forward the H28 work from v0.5 through v0.8. The original input packages did not name a separate author. This is an independent reconstruction. It does not contain Apple manufacturing artwork. No claim is made to external material.
+The starting point was an earlier Runway replica project (rev 0.3 and v0.4). This release carries forward the H28 work from v0.5 through v0.8. The maintainer credits Claude Code for the early reconstruction and OpenAI Codex for subsequent revisions and checks. The [design credits and pad comparison](../CREDITS.md) distinguish that account from observations in the PCB files. This is an independent reconstruction. It does not contain Apple manufacturing artwork. No claim is made to external material.
 
 ## Identifying the machine
 
