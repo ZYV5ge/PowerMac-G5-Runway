@@ -1,0 +1,14 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-24T21:41:26+0000",
+    "kicad_version": "9.0.2",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/35ece939-987d-4829-9fa4-073eb48d9329",
+            "violations": []
+        }
+    ],
+    "source": "runway_replica.kicad_sch"
+}
