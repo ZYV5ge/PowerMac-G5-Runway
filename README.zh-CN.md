@@ -9,7 +9,28 @@
 > [!WARNING]
 > **v0.8 H28 尚未实机验证，目前只供断电核对。** R1 至 R4 全部空焊。蓝牙供电、USB 极性和连接器配合仍待实测。尚未试插、上电或进行无线功能与整机 EMC 测试。
 
+[**原装板和复刻板逐件对照**](docs/parts.zh-CN.md) · [元器件装配图](docs/placement.zh-CN.png) · [正反面裸板](docs/board.png) · [装配背面](docs/underside.png) · [三维模型 GLB](https://raw.githubusercontent.com/ZYV5ge/PowerMac-G5-Runway/main/docs/runway-h28.glb) · [STEP](hardware/assembly/assembly_mechanical.step)
+
+![v0.8 H28 转接板完整装配效果，含母座、六颗电容和两根支柱](docs/assembly.png)
+
+## 板上装什么
+
+正面共 **7 件贴片元器件**。J2 用来连接 A1126。母座右侧从上到下依次是 C5、C2、C1、C3、C4。C6 在 R1 左边，接蓝牙独立电源。背面不贴件。
+
+![正面装配图，标出六颗电容和四组空焊盘](docs/placement.zh-CN.png)
+
+**C1 的 10 µF 和 C2 至 C6 各 1 µF 都是复刻试配值。** 六颗电容的原装容量、R1 和 R2 的原厂装配状态仍待确认。详见[原板照片坐标、各位号对照和 C1 的年代核对](docs/parts.zh-CN.md)。
+
+<details>
+<summary>展开查看正反面裸板图、母座局部及装配背面</summary>
+
 ![由制板数据绘制的正反面裸板预览](docs/board.png)
+
+![J2 局部与六颗电容](docs/components.png)
+
+![复刻板装配背面](docs/underside.png)
+
+</details>
 
 ## 按手头的设备选择资料
 

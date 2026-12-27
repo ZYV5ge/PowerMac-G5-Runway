@@ -9,7 +9,28 @@ Have an **A1126 AirPort Extreme / Bluetooth card** but no adapter? This project 
 > [!WARNING]
 > **Untested prototype. For unpowered review only.** Keep R1–R4 unpopulated. The Bluetooth supply, USB polarity and connector fit still need physical measurements. No system or EMC tests have been run.
 
+[**Original vs replica**](docs/parts.md) · [Placement drawing](docs/placement.png) · [Bare PCB](docs/board.png) · [Rear view](docs/underside.png) · [3D model (GLB)](https://raw.githubusercontent.com/ZYV5ge/PowerMac-G5-Runway/main/docs/runway-h28.glb) · [STEP](hardware/assembly/assembly_mechanical.step)
+
+![Assembled v0.8 H28 carrier with the socket, six capacitors and two posts](docs/assembly.png)
+
+## What goes on the board?
+
+The carrier has **seven SMT placements** on the front. J2 takes the A1126. Beside it sit C5, C2, C1, C3 and C4, in that order from the top. C6 sits beside R1 on the separate Bluetooth supply. The rear has no SMT parts.
+
+![Capacitor and resistor placement, front side](docs/placement.png)
+
+**10 µF for C1 and 1 µF each for C2–C6 are trial values.** The original capacitances and the factory population of R1 and R2 remain unknown. See the [original photo coordinates, component comparison and evidence for C1](docs/parts.md).
+
+<details>
+<summary>See the bare PCB, socket detail and assembled rear</summary>
+
 ![Front and rear of the unpopulated Runway H28 board, rendered from the v0.8 manufacturing layers](docs/board.png)
+
+![J2, the five main rail capacitors and C6 beside R1](docs/components.png)
+
+![Rear of the assembled replica](docs/underside.png)
+
+</details>
 
 ## Start with your hardware
 
