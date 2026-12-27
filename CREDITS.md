@@ -6,7 +6,7 @@
 | --- | --- | --- |
 | [@ZYV5ge](https://github.com/ZYV5ge) | Project lead and maintainer. Selected the Late 2005 target and H28 variant, supplied the early project and directed the revisions and release. | 发起并维护项目，提供早期工程，确定目标机型、合高方案、修订方向和发布许可。 |
 | [Claude Code](https://github.com/claude) · [Anthropic](https://github.com/anthropics) | AI-assisted design work on the early Runway reconstruction, including the v0.4 KiCad layout and preliminary pin mapping. | 参与早期复刻，形成 v0.4 KiCad 布局与初版引脚映射。 |
-| [Codex](https://github.com/codex) · [OpenAI](https://github.com/openai) | AI-assisted engineering on v0.5 through v0.8 H28, including layout revisions, photo comparisons, file checks, test-point tools and publication. | 参与 v0.5 至 v0.8 H28 修订、照片比对、文件核查、测点工具和公开资料整理。 |
+| [Codex](https://github.com/codex) · [OpenAI](https://github.com/openai) | AI-assisted engineering on v0.5 through v0.9 H28, including layout revisions, photo comparisons, file checks, test-point tools and publication. | 参与 v0.5 至 v0.9 H28 修订、照片比对、文件核查、测点工具和公开资料整理。 |
 
 The maintainer supplied the project history for the early design. The first public Git snapshot was v0.8 H28. Earlier work took place before the repository existed. These credits describe the design process. No vendor endorsement, independent certification or physical test is claimed.
 

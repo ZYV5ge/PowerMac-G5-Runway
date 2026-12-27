@@ -1,0 +1,88 @@
+{
+  "revision": "Runway v0.9 H28",
+  "gerbers": {
+    "runway_replica-B_Cu.gbl": "617a1031240baef0276306d6d98c8bf05f13233c3886ff2edb31d7987d885ec3",
+    "runway_replica-B_Mask.gbs": "4a17f37ba334b631d53c15d4ed5c160fbfeb5ebce8d45f1ddfa9df10b33386ea",
+    "runway_replica-B_Silkscreen.gbo": "8cfb7225c2122f8860d054f6183665785de727377419bd65d64ae6d99e278184",
+    "runway_replica-Edge_Cuts.gm1": "15403ef51d28f1439a0519e2c1d9fe3eeaea3e329f1ccf50920f20b10b04b3bc",
+    "runway_replica-F_Cu.gtl": "b5e410f5eb7eecf58e5c9afbafb6560bff10f16ba96947b371120c7256bfa15d",
+    "runway_replica-F_Mask.gts": "4a3edab3240dd2cb189991f61720823e532b576702c912bbd0277cb0e6c21496",
+    "runway_replica-F_Paste.gtp": "61cf6de2a0b5b2f1a4b45394be355ad7a5c1a16c0b102abd89908f98530b76df",
+    "runway_replica-F_Silkscreen.gto": "d620f8ecd9909d46d51f9b52bf4dbcd7b492610fa0a97e3d60edf11251247cd8",
+    "runway_replica-In1_Cu.g1": "8faaf8ec9ab0e041d2e5e3bfd7e69181da6b880558909d0c31f9c3cea37fdbea",
+    "runway_replica-In2_Cu.g2": "b01da31635182f179851b9d92948162140953df995e751236e24a1f2e39a0661",
+    "runway_replica-PTH.drl": "7ecd4a3aab2f0223cb6a96be96dd134fe7e200f2113ad6d4c83bee63d88244c9"
+  },
+  "illustrations": {
+    "placement.png": {
+      "size": [
+        2640,
+        1800
+      ],
+      "sha256": "51935a2e7e0f3fde49651e48bf95834ad1c45427b15fcc4cf4dddd61035181a4"
+    },
+    "placement.zh-CN.png": {
+      "size": [
+        2640,
+        1800
+      ],
+      "sha256": "98ae63d343fb988d8a7ca321ccac15a727fcf0fbebd40b06dea60f4d3d47bb11"
+    },
+    "assembly.png": {
+      "size": [
+        2000,
+        1640
+      ],
+      "sha256": "26aa3cd8427a48e7a6b4eadb4253a03329f21b1675669adce95880f6c8932510"
+    },
+    "components.png": {
+      "size": [
+        1830,
+        1240
+      ],
+      "sha256": "7465ace8ace6f85573b53a1697ef470b8533207e62549b217725f8764b7cd0a5"
+    },
+    "underside.png": {
+      "size": [
+        1656,
+        1406
+      ],
+      "sha256": "a9fa6d1c31133fc2a2983fafaff39fd296ab535447d07c0442019732978db8d8"
+    },
+    "board.png": {
+      "size": [
+        2400,
+        1320
+      ],
+      "sha256": "5ec63b2cc8c2948762c30889bcead2c42d35dcdb5bad794f85d92dc3c1732a97"
+    },
+    "runway-h28.glb": {
+      "sha256": "00e5da03631222604d3d656fe0f76d6b5f22306a9cbb17b4741793c22065db13"
+    }
+  },
+  "verification": {
+    "top": {
+      "changed_pixels": 2412,
+      "non_silk_changes": 0,
+      "change_bbox_mm_from_board_top_left": [
+        27.7,
+        7.983,
+        28.817,
+        9.317
+      ]
+    },
+    "bottom": {
+      "changed_pixels": 1616,
+      "non_silk_changes": 0,
+      "change_bbox_mm_from_board_top_left": [
+        28.383,
+        8.433,
+        29.3,
+        9.483
+      ]
+    },
+    "unchanged_endpoint_locations": 206
+  },
+  "positions.csv": "4b4f0d3b79c9d6d79aef2dbd55a67071f23d6fd5d2a02d2e38cd61a6a588a62c",
+  "assembly_mechanical.step": "59dc0239305515cddf7f8256c9d0ce7b646da85539ef1492a541f8220e0c349a"
+}

@@ -1,6 +1,6 @@
 # Reading the data
 
-These are records of the v0.8 files and photographic studies. The columns for actual readings in [continuity.csv](continuity.csv) are intentionally blank. Read [the review](../docs/verification.md) before interpreting these tables.
+These are records of the v0.9 outputs and earlier photographic studies on unchanged copper. The columns for actual readings in [continuity.csv](continuity.csv) are intentionally blank. Read [the review](../docs/verification.md) before interpreting these tables.
 
 - `slot.csv` and `card.csv` separate the 100 host contacts from the 80 card contacts. English net labels are shared across tables. Some measurement headings and notes are in Chinese.
 - `copper.json` and `endpoints.csv` capture the logical grouping and manufacturing comparison. `barrels.csv` uses KiCad coordinates. Row 1 after the header is hole 1. Leading apostrophes protect spreadsheet cells that contain a leading plus or minus.

@@ -6,4 +6,4 @@
   (pad "1" smd rect (at -0.5 0) (size 0.5 0.5) (layers "F.Cu" "F.Paste" "F.Mask") (solder_mask_margin 0.035) (thermal_bridge_angle 45) (tstamp 5d0bd30f-a9af-471b-b87c-0db30dc50af5))
   (pad "2" smd rect (at 0.5 0) (size 0.5 0.5) (layers "F.Cu" "F.Paste" "F.Mask") (solder_mask_margin 0.035) (thermal_bridge_angle 45) (tstamp 1731e30d-d8a1-403d-b6e4-47a2a6db5661))
   (fp_rect (start -0.92 -0.51) (end 0.92 0.51) (stroke (width 0.05) (type default)) (fill none) (layer "F.CrtYd") (tstamp a82c9d8e-eef9-59c7-9c15-8c88c0342edf))
-  (fp_rect (start -0.6 -0.35) (end 0.6 0.35) (stroke (width 0.08) (type default)) (fill none) (layer "F.Fab") (tstamp b8e2d603-7c7b-5c2a-a411-ec6fd6182d23)) (model "${KIPRJMOD}/models/MLCC_1UF.step" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0))))
+  (fp_rect (start -0.525 -0.275) (end 0.525 0.275) (stroke (width 0.08) (type default)) (fill none) (layer "F.Fab") (tstamp b8e2d603-7c7b-5c2a-a411-ec6fd6182d23)) (model "${KIPRJMOD}/models/MLCC_1UF.step" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0))))

@@ -8,6 +8,8 @@ body:
         Please report only measurements you can make with the hardware disconnected. Do not apply power, bridge pins or force a connector. Redact serial numbers and MAC addresses. Share only images you can publish.
         
         请在断电、分板状态下测量。不要通电、短接或强行扣合。遮挡序列号和 MAC 地址，只上传你有权公开的图片。
+        See the [original-board checks](https://github.com/ZYV5ge/PowerMac-G5-Runway/blob/main/docs/original-board.md). Partial results are welcome. Please leave all components in place.
+        可只填写部分结果，无需拆焊。
   - type: dropdown
     id: specimen
     attributes:
@@ -43,6 +45,17 @@ body:
       description: Record raw values, repeats and control readings. Distinguish J1 slot numbers from J2 contacts. 请将实测值和推断分开，标清 J1 和 J2。
     validations:
       required: true
+  - type: textarea
+    id: original
+    attributes:
+      label: Original board details / 原装板细节
+      description: Any subset is useful. C1–C5 may be parallel. Record the group reading separately from C6. 请先查通断，分别记录整组和 C6 的读数。
+      placeholder: |
+        C1–C5 shared rail and total / 是否并联及总量
+        C6 and test conditions / C6 与仪表频率、电平
+        R1 and R2 present or empty / 有无装件
+        J1 slots 76, 77, 78, 79, 81 and ground reference 80 / 蓝牙相关通断
+        J2 markings, dimensions or photos / 母座标记、尺寸或照片
   - type: textarea
     id: notes
     attributes:

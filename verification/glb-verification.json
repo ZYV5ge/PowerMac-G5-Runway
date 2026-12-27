@@ -1,0 +1,142 @@
+{
+  "revision": "v0.9 H28",
+  "glb_sha256": "00e5da03631222604d3d656fe0f76d6b5f22306a9cbb17b4741793c22065db13",
+  "nodes": [
+    "C1",
+    "C5",
+    "C4",
+    "J2",
+    "J2 leads",
+    "SDF1",
+    "C2",
+    "C3",
+    "SDF2",
+    "C6",
+    "PCB",
+    "J2 detail"
+  ],
+  "capacitors": [
+    {
+      "name": "C1",
+      "mpn": "885012105012",
+      "step_centre_mm": [
+        48.68,
+        -29.368,
+        1.275
+      ],
+      "size_mm": [
+        1.05,
+        0.55,
+        0.55
+      ]
+    },
+    {
+      "name": "C5",
+      "mpn": "885012105012",
+      "step_centre_mm": [
+        48.68,
+        -25.144,
+        1.275
+      ],
+      "size_mm": [
+        1.05,
+        0.55,
+        0.55
+      ]
+    },
+    {
+      "name": "C4",
+      "mpn": "885012105012",
+      "step_centre_mm": [
+        48.68,
+        -32.488,
+        1.275
+      ],
+      "size_mm": [
+        1.05,
+        0.55,
+        0.55
+      ]
+    },
+    {
+      "name": "C2",
+      "mpn": "885012105012",
+      "step_centre_mm": [
+        48.68,
+        -27.168,
+        1.275
+      ],
+      "size_mm": [
+        1.05,
+        0.55,
+        0.55
+      ]
+    },
+    {
+      "name": "C3",
+      "mpn": "885012105012",
+      "step_centre_mm": [
+        48.68,
+        -30.952,
+        1.275
+      ],
+      "size_mm": [
+        1.05,
+        0.55,
+        0.55
+      ]
+    },
+    {
+      "name": "C6",
+      "mpn": "885012105012",
+      "step_centre_mm": [
+        29.52,
+        -45.64,
+        1.275
+      ],
+      "size_mm": [
+        1.05,
+        0.55,
+        0.55
+      ]
+    }
+  ],
+  "embedded_textures": [
+    {
+      "side": "top",
+      "width_px": 3499,
+      "height_px": 3576,
+      "matched_pixels": 12512424,
+      "png_sha256": "6bfcb645dd1f414976e32e3861b9871ddd51c8f927075c87c85aa986d10eeac6"
+    },
+    {
+      "side": "bottom",
+      "width_px": 3499,
+      "height_px": 3576,
+      "matched_pixels": 12512424,
+      "png_sha256": "6fe54b221e92d00f322ed9339172cd59fc94e67f38c1f38c53769dca7c72ba7a"
+    }
+  ],
+  "validator": "2.0.0-dev.3.10",
+  "issues": {
+    "numErrors": 0,
+    "numWarnings": 0,
+    "numInfos": 2,
+    "numHints": 0,
+    "messages": [
+      {
+        "code": "IMAGE_NPOT_DIMENSIONS",
+        "message": "Image has non-power-of-two dimensions: 3499x3576.",
+        "severity": 2,
+        "pointer": "/images/0"
+      },
+      {
+        "code": "IMAGE_NPOT_DIMENSIONS",
+        "message": "Image has non-power-of-two dimensions: 3499x3576.",
+        "severity": 2,
+        "pointer": "/images/1"
+      }
+    ],
+    "truncated": false
+  }
+}

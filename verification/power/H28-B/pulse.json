@@ -1,0 +1,11 @@
+{
+  "assumption": "100 mA over 1 us, isolated ideal capacitors only, no host replenishment, nominal values. Not system transient prediction.",
+  "simulated_mV": {
+    "main": 200.0,
+    "bt": 100.0
+  },
+  "expected_mV": {
+    "main": 200,
+    "bt": 100
+  }
+}

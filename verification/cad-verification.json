@@ -1,0 +1,1377 @@
+{
+  "project": "Runway v0.9 H28",
+  "method": "OpenCascade / occt-import-js, mm, mesh tolerance 0.008 mm, angular deflection 0.2. Compare triangle multisets after sorting at 1e-5 mm rounding.",
+  "inputs": {
+    "v0.8": "216d4bd0e0cc06cd1621b2d33fb996d7b871a0bd673d6a023e7edfa021c8e061",
+    "v0.9": "59dc0239305515cddf7f8256c9d0ce7b646da85539ef1492a541f8220e0c349a"
+  },
+  "parts": [
+    {
+      "name": "C1",
+      "id": 0,
+      "centre_mm": [
+        48.68,
+        -29.368,
+        1.275
+      ],
+      "envelope_mm": [
+        1.05,
+        0.55,
+        0.55
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "C5",
+      "id": 1,
+      "centre_mm": [
+        48.68,
+        -25.144,
+        1.275
+      ],
+      "envelope_mm": [
+        1.05,
+        0.55,
+        0.55
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "C4",
+      "id": 2,
+      "centre_mm": [
+        48.68,
+        -32.488,
+        1.275
+      ],
+      "envelope_mm": [
+        1.05,
+        0.55,
+        0.55
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2",
+      "id": 3,
+      "centre_mm": [
+        40.88,
+        -31.304,
+        2.15
+      ],
+      "envelope_mm": [
+        4,
+        18.1,
+        3.2
+      ],
+      "triangles": 516
+    },
+    {
+      "name": "J2.1",
+      "id": 4,
+      "centre_mm": [
+        38.63,
+        -23.504,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.2",
+      "id": 5,
+      "centre_mm": [
+        43.13,
+        -23.504,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.3",
+      "id": 6,
+      "centre_mm": [
+        38.63,
+        -23.904,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.4",
+      "id": 7,
+      "centre_mm": [
+        43.13,
+        -23.904,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.5",
+      "id": 8,
+      "centre_mm": [
+        38.63,
+        -24.304,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.6",
+      "id": 9,
+      "centre_mm": [
+        43.13,
+        -24.304,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.7",
+      "id": 10,
+      "centre_mm": [
+        38.63,
+        -24.704,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.8",
+      "id": 11,
+      "centre_mm": [
+        43.13,
+        -24.704,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.9",
+      "id": 12,
+      "centre_mm": [
+        38.63,
+        -25.104,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.10",
+      "id": 13,
+      "centre_mm": [
+        43.13,
+        -25.104,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.11",
+      "id": 14,
+      "centre_mm": [
+        38.63,
+        -25.504,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.12",
+      "id": 15,
+      "centre_mm": [
+        43.13,
+        -25.504,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.13",
+      "id": 16,
+      "centre_mm": [
+        38.63,
+        -25.904,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.14",
+      "id": 17,
+      "centre_mm": [
+        43.13,
+        -25.904,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.15",
+      "id": 18,
+      "centre_mm": [
+        38.63,
+        -26.304,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.16",
+      "id": 19,
+      "centre_mm": [
+        43.13,
+        -26.304,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.17",
+      "id": 20,
+      "centre_mm": [
+        38.63,
+        -26.704,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.18",
+      "id": 21,
+      "centre_mm": [
+        43.13,
+        -26.704,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.19",
+      "id": 22,
+      "centre_mm": [
+        38.63,
+        -27.104,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.20",
+      "id": 23,
+      "centre_mm": [
+        43.13,
+        -27.104,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.21",
+      "id": 24,
+      "centre_mm": [
+        38.63,
+        -27.504,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.22",
+      "id": 25,
+      "centre_mm": [
+        43.13,
+        -27.504,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.23",
+      "id": 26,
+      "centre_mm": [
+        38.63,
+        -27.904,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.24",
+      "id": 27,
+      "centre_mm": [
+        43.13,
+        -27.904,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.25",
+      "id": 28,
+      "centre_mm": [
+        38.63,
+        -28.304,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.26",
+      "id": 29,
+      "centre_mm": [
+        43.13,
+        -28.304,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.27",
+      "id": 30,
+      "centre_mm": [
+        38.63,
+        -28.704,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.28",
+      "id": 31,
+      "centre_mm": [
+        43.13,
+        -28.704,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.29",
+      "id": 32,
+      "centre_mm": [
+        38.63,
+        -29.104,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.30",
+      "id": 33,
+      "centre_mm": [
+        43.13,
+        -29.104,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.31",
+      "id": 34,
+      "centre_mm": [
+        38.63,
+        -29.504,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.32",
+      "id": 35,
+      "centre_mm": [
+        43.13,
+        -29.504,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.33",
+      "id": 36,
+      "centre_mm": [
+        38.63,
+        -29.904,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.34",
+      "id": 37,
+      "centre_mm": [
+        43.13,
+        -29.904,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.35",
+      "id": 38,
+      "centre_mm": [
+        38.63,
+        -30.304,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.36",
+      "id": 39,
+      "centre_mm": [
+        43.13,
+        -30.304,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.37",
+      "id": 40,
+      "centre_mm": [
+        38.63,
+        -30.704,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.38",
+      "id": 41,
+      "centre_mm": [
+        43.13,
+        -30.704,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.39",
+      "id": 42,
+      "centre_mm": [
+        38.63,
+        -31.104,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.40",
+      "id": 43,
+      "centre_mm": [
+        43.13,
+        -31.104,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.41",
+      "id": 44,
+      "centre_mm": [
+        38.63,
+        -31.504,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.42",
+      "id": 45,
+      "centre_mm": [
+        43.13,
+        -31.504,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.43",
+      "id": 46,
+      "centre_mm": [
+        38.63,
+        -31.904,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.44",
+      "id": 47,
+      "centre_mm": [
+        43.13,
+        -31.904,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.45",
+      "id": 48,
+      "centre_mm": [
+        38.63,
+        -32.304,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.46",
+      "id": 49,
+      "centre_mm": [
+        43.13,
+        -32.304,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.47",
+      "id": 50,
+      "centre_mm": [
+        38.63,
+        -32.704,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.48",
+      "id": 51,
+      "centre_mm": [
+        43.13,
+        -32.704,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.49",
+      "id": 52,
+      "centre_mm": [
+        38.63,
+        -33.104,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.50",
+      "id": 53,
+      "centre_mm": [
+        43.13,
+        -33.104,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.51",
+      "id": 54,
+      "centre_mm": [
+        38.63,
+        -33.504,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.52",
+      "id": 55,
+      "centre_mm": [
+        43.13,
+        -33.504,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.53",
+      "id": 56,
+      "centre_mm": [
+        38.63,
+        -33.904,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.54",
+      "id": 57,
+      "centre_mm": [
+        43.13,
+        -33.904,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.55",
+      "id": 58,
+      "centre_mm": [
+        38.63,
+        -34.304,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.56",
+      "id": 59,
+      "centre_mm": [
+        43.13,
+        -34.304,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.57",
+      "id": 60,
+      "centre_mm": [
+        38.63,
+        -34.704,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.58",
+      "id": 61,
+      "centre_mm": [
+        43.13,
+        -34.704,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.59",
+      "id": 62,
+      "centre_mm": [
+        38.63,
+        -35.104,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.60",
+      "id": 63,
+      "centre_mm": [
+        43.13,
+        -35.104,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.61",
+      "id": 64,
+      "centre_mm": [
+        38.63,
+        -35.504,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.62",
+      "id": 65,
+      "centre_mm": [
+        43.13,
+        -35.504,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.63",
+      "id": 66,
+      "centre_mm": [
+        38.63,
+        -35.904,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.64",
+      "id": 67,
+      "centre_mm": [
+        43.13,
+        -35.904,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.65",
+      "id": 68,
+      "centre_mm": [
+        38.63,
+        -36.304,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.66",
+      "id": 69,
+      "centre_mm": [
+        43.13,
+        -36.304,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.67",
+      "id": 70,
+      "centre_mm": [
+        38.63,
+        -36.704,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.68",
+      "id": 71,
+      "centre_mm": [
+        43.13,
+        -36.704,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.69",
+      "id": 72,
+      "centre_mm": [
+        38.63,
+        -37.104,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.70",
+      "id": 73,
+      "centre_mm": [
+        43.13,
+        -37.104,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.71",
+      "id": 74,
+      "centre_mm": [
+        38.63,
+        -37.504,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.72",
+      "id": 75,
+      "centre_mm": [
+        43.13,
+        -37.504,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.73",
+      "id": 76,
+      "centre_mm": [
+        38.63,
+        -37.904,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.74",
+      "id": 77,
+      "centre_mm": [
+        43.13,
+        -37.904,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.75",
+      "id": 78,
+      "centre_mm": [
+        38.63,
+        -38.304,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.76",
+      "id": 79,
+      "centre_mm": [
+        43.13,
+        -38.304,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.77",
+      "id": 80,
+      "centre_mm": [
+        38.63,
+        -38.704,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.78",
+      "id": 81,
+      "centre_mm": [
+        43.13,
+        -38.704,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.79",
+      "id": 82,
+      "centre_mm": [
+        38.63,
+        -39.104,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "J2.80",
+      "id": 83,
+      "centre_mm": [
+        43.13,
+        -39.104,
+        1.05
+      ],
+      "envelope_mm": [
+        0.5,
+        0.17,
+        0.1
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "SDF1",
+      "id": 84,
+      "centre_mm": [
+        2.82493,
+        -16.544,
+        1.5
+      ],
+      "envelope_mm": [
+        2.99814,
+        2.99907,
+        4.6
+      ],
+      "triangles": 500
+    },
+    {
+      "name": "C2",
+      "id": 85,
+      "centre_mm": [
+        48.68,
+        -27.168,
+        1.275
+      ],
+      "envelope_mm": [
+        1.05,
+        0.55,
+        0.55
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "C3",
+      "id": 86,
+      "centre_mm": [
+        48.68,
+        -30.952,
+        1.275
+      ],
+      "envelope_mm": [
+        1.05,
+        0.55,
+        0.55
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "SDF2",
+      "id": 87,
+      "centre_mm": [
+        36.12093,
+        -41.664,
+        1.5
+      ],
+      "envelope_mm": [
+        2.99814,
+        2.99907,
+        4.6
+      ],
+      "triangles": 500
+    },
+    {
+      "name": "C6",
+      "id": 88,
+      "centre_mm": [
+        29.52,
+        -45.64,
+        1.275
+      ],
+      "envelope_mm": [
+        1.05,
+        0.55,
+        0.55
+      ],
+      "triangles": 12
+    },
+    {
+      "name": "PCB",
+      "id": 89,
+      "centre_mm": [
+        29.16,
+        -29.8,
+        0.5
+      ],
+      "envelope_mm": [
+        58.32,
+        59.6,
+        1
+      ],
+      "triangles": 1960
+    }
+  ],
+  "comparison": {
+    "identical_meshes": 88,
+    "changed_meshes": [
+      "C1",
+      "PCB"
+    ],
+    "unchanged_xy_centres": 90,
+    "pcb_boundary": {
+      "node_count": 970,
+      "points_hash": "9c84212e451d8fd57598f9c01f348fe38bdc3e2b6fef82d47630538db396c6a0",
+      "edge_count": 2910,
+      "edge_hash": "9fb606571ef8c1eee5aa8c4b9132e7915f2853a219c052c43edc40bc60981f4f"
+    },
+    "pcb_boundary_matched": true,
+    "notes": "For PCB, compare the vertex set plus face boundaries from cancelling shared edges of co-planar triangles. The diagonal used to tessellate a plane may change."
+  },
+  "unmodelled": "No A1126 module, antenna, chassis, fasteners, film, thread, solder or tolerance simulation."
+}

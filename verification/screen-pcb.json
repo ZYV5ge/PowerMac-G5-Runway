@@ -1,0 +1,239 @@
+{
+  "analysis": "pcb",
+  "schema": "1.4.0",
+  "summary": {
+    "total_findings": 45,
+    "by_severity": {
+      "error": 2,
+      "warning": 26,
+      "info": 17
+    }
+  },
+  "items": [
+    {
+      "rule": "CC-002",
+      "severity": "warning",
+      "description": "Narrow signal: AD0 min 0.1mm"
+    },
+    {
+      "rule": "CC-002",
+      "severity": "warning",
+      "description": "Narrow signal: AD11 min 0.1mm"
+    },
+    {
+      "rule": "CC-002",
+      "severity": "warning",
+      "description": "Narrow signal: AD13 min 0.1mm"
+    },
+    {
+      "rule": "CC-002",
+      "severity": "warning",
+      "description": "Narrow signal: AD15 min 0.1mm"
+    },
+    {
+      "rule": "CC-002",
+      "severity": "warning",
+      "description": "Narrow signal: AD16 min 0.1mm"
+    },
+    {
+      "rule": "CC-002",
+      "severity": "warning",
+      "description": "Narrow signal: AD18 min 0.1mm"
+    },
+    {
+      "rule": "CC-002",
+      "severity": "warning",
+      "description": "Narrow signal: AD2 min 0.1mm"
+    },
+    {
+      "rule": "CC-002",
+      "severity": "warning",
+      "description": "Narrow signal: AD20 min 0.1mm"
+    },
+    {
+      "rule": "CC-002",
+      "severity": "warning",
+      "description": "Narrow signal: AD22 min 0.1mm"
+    },
+    {
+      "rule": "CC-002",
+      "severity": "warning",
+      "description": "Narrow signal: AD4 min 0.1mm"
+    },
+    {
+      "rule": "CC-002",
+      "severity": "warning",
+      "description": "Narrow signal: AD6 min 0.1mm"
+    },
+    {
+      "rule": "CC-002",
+      "severity": "warning",
+      "description": "Narrow signal: AD9 min 0.1mm"
+    },
+    {
+      "rule": "CC-002",
+      "severity": "warning",
+      "description": "Narrow signal: CBE0# min 0.1mm"
+    },
+    {
+      "rule": "CC-002",
+      "severity": "warning",
+      "description": "Narrow signal: DEVSEL# min 0.1mm"
+    },
+    {
+      "rule": "CC-002",
+      "severity": "warning",
+      "description": "Narrow signal: FRAME# min 0.1mm"
+    },
+    {
+      "rule": "CC-002",
+      "severity": "warning",
+      "description": "Narrow signal: IDSEL min 0.1mm"
+    },
+    {
+      "rule": "CC-002",
+      "severity": "warning",
+      "description": "Narrow signal: PAR min 0.1mm"
+    },
+    {
+      "rule": "CC-002",
+      "severity": "warning",
+      "description": "Narrow signal: ROM_OE# min 0.1mm"
+    },
+    {
+      "rule": "CC-002",
+      "severity": "warning",
+      "description": "Narrow signal: STOP# min 0.1mm"
+    },
+    {
+      "rule": "CC-002",
+      "severity": "warning",
+      "description": "Narrow signal: TRDY# min 0.1mm"
+    },
+    {
+      "rule": "CC-DET",
+      "severity": "info",
+      "description": "Power net +3V3: 0.2mm min trace"
+    },
+    {
+      "rule": "CC-DET",
+      "severity": "info",
+      "description": "Power net GND: 0.16mm min trace"
+    },
+    {
+      "rule": "CP-002",
+      "severity": "info",
+      "description": "No opposite-layer copper under J1"
+    },
+    {
+      "rule": "CP-002",
+      "severity": "info",
+      "description": "No opposite-layer copper under SDF1"
+    },
+    {
+      "rule": "CP-002",
+      "severity": "info",
+      "description": "No opposite-layer copper under SDF2"
+    },
+    {
+      "rule": "CP-002",
+      "severity": "info",
+      "description": "No opposite-layer copper under Z1"
+    },
+    {
+      "rule": "CP-002",
+      "severity": "info",
+      "description": "No opposite-layer copper under Z2"
+    },
+    {
+      "rule": "DFM-001",
+      "severity": "warning",
+      "description": "Track spacing 0.1182mm requires advanced process (standard: 0.127mm)"
+    },
+    {
+      "rule": "DFM-001",
+      "severity": "warning",
+      "description": "Track width 0.1mm requires advanced process (standard: 0.127mm)"
+    },
+    {
+      "rule": "FD-001",
+      "severity": "error",
+      "description": "Only 2 fiducial(s) on F.Cu (need >= 3) (finest pad dim 0.23mm — BGA/fine-pitch QFN present)"
+    },
+    {
+      "rule": "PM-001",
+      "severity": "warning",
+      "description": "Courtyard overlap between Z2 and R2 (0.41mm²)"
+    },
+    {
+      "rule": "PM-002",
+      "severity": "info",
+      "description": "J1 is 0.0mm from board edge (edge-mount footprint — by-design at board edge)"
+    },
+    {
+      "rule": "PM-002",
+      "severity": "warning",
+      "description": "Z1 is 0.8mm from board edge"
+    },
+    {
+      "rule": "PM-002",
+      "severity": "warning",
+      "description": "Z2 is 0.71mm from board edge"
+    },
+    {
+      "rule": "RT-001",
+      "severity": "error",
+      "description": "Unrouted net unconnected-(Z1-Pad1) (2 pads)"
+    },
+    {
+      "rule": "TB-001",
+      "severity": "info",
+      "description": "C1 (0402) tombstoning risk: medium"
+    },
+    {
+      "rule": "TB-001",
+      "severity": "info",
+      "description": "C2 (0402) tombstoning risk: medium"
+    },
+    {
+      "rule": "TB-001",
+      "severity": "info",
+      "description": "C3 (0402) tombstoning risk: medium"
+    },
+    {
+      "rule": "TB-001",
+      "severity": "info",
+      "description": "C4 (0402) tombstoning risk: medium"
+    },
+    {
+      "rule": "TB-001",
+      "severity": "info",
+      "description": "C5 (0402) tombstoning risk: medium"
+    },
+    {
+      "rule": "TB-001",
+      "severity": "info",
+      "description": "C6 (0402) tombstoning risk: medium"
+    },
+    {
+      "rule": "TE-001",
+      "severity": "warning",
+      "description": "Test point coverage: 0/86 nets (0%)"
+    },
+    {
+      "rule": "TS-DET",
+      "severity": "info",
+      "description": "Zone stitching: +3V3 20 vias"
+    },
+    {
+      "rule": "TS-DET",
+      "severity": "info",
+      "description": "Zone stitching: +3V3_BT 4 vias"
+    },
+    {
+      "rule": "TS-DET",
+      "severity": "info",
+      "description": "Zone stitching: GND 68 vias"
+    }
+  ]
+}

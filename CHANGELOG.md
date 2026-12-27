@@ -1,5 +1,11 @@
 # Design history
 
+## [v0.9 H28](https://github.com/ZYV5ge/PowerMac-G5-Runway/releases/tag/v0.9-H28) · untested engineering sample
+
+- Default A fits six 1 µF MLCCs. Alternate B keeps C6 at 1 µF and fits 100 nF at C1–C5. The [two builds](hardware/assembly/alternate-B/README.md) share one PCB. Neither has been verified on Apple hardware.
+- Replaced the v0.8 trial 10 µF at C1. Updated the schematic, both legends, package drawing, six identical body envelopes, two assembly lists and placement exports, views, 1:1 sheets and measurement instructions.
+- Rechecked KiCad, plotted copper, drill connectivity, power models and assembly. The previous nine fabrication files outside the two legends are geometrically unchanged. [Review](docs/review.zh-CN.md).
+
 ## Community documentation
 
 - Credit [ZYV5ge, Claude Code and OpenAI Codex](CREDITS.md) and compare the v0.4 and v0.8 H28 interface assignments.

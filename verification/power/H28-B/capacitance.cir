@@ -1,0 +1,20 @@
+Runway v0.9 H28-B ideal isolated capacitor-bank check at 1 kHz
+* Supply paths intentionally removed for independent capacitance extraction.
+* No DC bias derating, ESR or ESL. 1 V ac excitation on each separate rail.
+Vw main 0 DC 0 AC 1
+Vb bt 0 DC 0 AC 1
+C1 main 0 0.1u
+C2 main 0 0.1u
+C3 main 0 0.1u
+C4 main 0 0.1u
+C5 main 0 0.1u
+C6 bt 0 1u
+.control
+set numdgt=12
+ac lin 1 1000 1000
+let wifi_uf = 1e6*mag(i(vw))/(2*pi*1000)
+let bt_uf = 1e6*mag(i(vb))/(2*pi*1000)
+print wifi_uf bt_uf
+quit
+.endc
+.end

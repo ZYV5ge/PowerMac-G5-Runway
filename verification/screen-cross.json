@@ -1,0 +1,29 @@
+{
+  "analysis": "cross",
+  "schema": "1.4.0",
+  "summary": {
+    "total_findings": 3,
+    "by_severity": {
+      "error": 0,
+      "warning": 2,
+      "info": 1
+    }
+  },
+  "items": [
+    {
+      "rule": "XV-001",
+      "severity": "info",
+      "description": "2 component(s) in PCB but not schematic"
+    },
+    {
+      "rule": "NR-001",
+      "severity": "warning",
+      "description": "clock net PCICLK: 1.6mm from board edge"
+    },
+    {
+      "rule": "PS-002",
+      "severity": "warning",
+      "description": "+3V3_BT plane split: 2 islands, 1 signals crossing"
+    }
+  ]
+}

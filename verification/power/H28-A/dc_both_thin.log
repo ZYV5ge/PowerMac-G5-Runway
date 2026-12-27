@@ -1,0 +1,22 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: runway v0.9 h28-a copper-only dc, two assumed 3.3 v sources, ideal currents
+
+Doing analysis at TEMP = 20.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+wifi_fw_mv = 9.761491652287e-01
+bt_fw_mv = 1.622819709780e+00
+return_mv = 1.703561096160e-01
+wifi_total_mv = 1.146505274845e+00
+bt_total_mv = 1.793175819396e+00
+wifi_pin_v = 3.298853494725e+00
+bt_pin_v = 3.298206824181e+00
+wifi_ma = 9.999999999996e+01
+bt_ma = 9.999999999999e+01
+ngspice-44.2 done
+

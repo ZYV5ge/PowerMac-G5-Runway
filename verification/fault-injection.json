@@ -1,0 +1,198 @@
+{
+ "hashes": [
+  {
+   ".kicad_pcb": "674ff26d3ab8a0e9973ffa4e079f9402f0d4b44f99cbf81b4d47f982441c91e3",
+   ".kicad_sch": "f9deaf45108c23eb986d01f5f703c2d0de73f34d1e9c10a393e794a2749259bc"
+  },
+  {
+   ".kicad_pcb": "23251f096ef972f219eda5ef003b9ded7baa1c41234d0c5c64877d3138144f15",
+   ".kicad_sch": "7fbd25bf859caa6e05b2c30d67afc972d9920c99ea9b3736800004d0b4c36a23"
+  }
+ ],
+ "networks_after_drilled": [
+  89,
+  89
+ ],
+ "detailed_geometry": {
+  "mask_gap": 0.5,
+  "courtyard_gap_to_R3": 0.92,
+  "court_to_finger_court": 7.88,
+  "min_body_side_room": 0.065,
+  "min_toe_allowance": 0.425,
+  "short_body_over_pad_each": 0.225,
+  "body_depth_to_shoulder": 2.021,
+  "pad_depth_to_shoulder": 1.956,
+  "R4_body_clearance_to_R3_max_body": 2.15,
+  "R4_nearest_other_component_pad": [
+   1.3,
+   "R3.2"
+  ]
+ },
+ "clearances": {
+  "USB_BT_N": [
+   [
+    0.47,
+    "segment",
+    "via",
+    [
+     "F.Cu"
+    ]
+   ],
+   [
+    0.47,
+    "segment",
+    "via",
+    [
+     "F.Cu"
+    ]
+   ]
+  ],
+  "USB_BT_P": [
+   [
+    0.333166,
+    "via",
+    "segment",
+    [
+     "F.Cu"
+    ]
+   ],
+   [
+    0.333166,
+    "via",
+    "segment",
+    [
+     "F.Cu"
+    ]
+   ]
+  ],
+  "SLOT81": [
+   [
+    1.04,
+    "pad",
+    "pad",
+    [
+     "B.Cu"
+    ]
+   ],
+   [
+    1.04,
+    "pad",
+    "pad",
+    [
+     "B.Cu"
+    ]
+   ]
+  ],
+  "GND": [
+   [
+    0.1605,
+    "via",
+    "zone",
+    [
+     "In1.Cu"
+    ]
+   ],
+   [
+    0.23,
+    "segment",
+    "via",
+    [
+     "B.Cu"
+    ]
+   ]
+  ],
+  "+3V3_BT": [
+   [
+    0.24,
+    "pad",
+    "pad",
+    [
+     "B.Cu"
+    ]
+   ],
+   [
+    0.24,
+    "pad",
+    "pad",
+    [
+     "B.Cu"
+    ]
+   ]
+  ],
+  "+3V3": [
+   [
+    14.032,
+    "pad",
+    "pad",
+    [
+     "B.Cu"
+    ]
+   ],
+   [
+    14.032,
+    "pad",
+    "pad",
+    [
+     "B.Cu"
+    ]
+   ]
+  ],
+  "ROM_CS#": [
+   [
+    0.24,
+    "pad",
+    "pad",
+    [
+     "B.Cu"
+    ]
+   ],
+   [
+    0.24,
+    "pad",
+    "pad",
+    [
+     "B.Cu"
+    ]
+   ]
+  ],
+  "AD0": [
+   [
+    1.753287,
+    "segment",
+    "via",
+    [
+     "B.Cu"
+    ]
+   ],
+   [
+    1.753287,
+    "segment",
+    "via",
+    [
+     "B.Cu"
+    ]
+   ]
+  ]
+ },
+ "clearance_void_changed": [],
+ "simulated_faults_detected": {
+  "break77": "([['J1.B12', 'R4.1']], [['J1.B12'], ['R4.1']])",
+  "break81": "([['J1.B10', 'R3.1']], [['J1.B10'], ['R3.1']])",
+  "break76": "([['J1.F13', 'J2.75']], [['J1.F13'], ['J2.75']])",
+  "short77": "[({'GND', 'SLOT77'}, {'J1.F43', 'J1.F11', 'J2.77', 'J1.F27', 'J1.B33', 'C1.2', 'J1.F48', 'C2.2', 'R1.1', 'C4.2', 'J2.5', 'J1.F14', 'J2.47', 'C6.2', 'J2.1', 'C3.2', 'R4.2', 'R4.1', 'J2.37', 'J2.52', 'J1.F50', 'J1.B45', 'J1.B12', 'J1.B25', 'J1.F23', 'J2.25', 'J2.64', 'J1.F38', 'J1.F18', 'J1.B15', 'J1.B39', 'J2.55', 'J1.F32', 'C5.2', 'R3.2', 'J2.63', 'J2.72', 'J1.B19', 'J2.15', 'J2.24', 'J2.71', 'J2.12', 'J2.36'})]",
+  "short81": "[({'GND', 'SLOT81'}, {'J1.F43', 'J1.F11', 'J2.77', 'J1.F27', 'J1.B33', 'C1.2', 'J1.F48', 'C2.2', 'R1.1', 'C4.2', 'J1.B10', 'J2.5', 'J1.F14', 'J2.47', 'C6.2', 'J2.1', 'R3.1', 'C3.2', 'R4.2', 'J2.37', 'J2.52', 'J1.F50', 'J1.B45', 'J1.B25', 'J1.F23', 'J2.25', 'J2.64', 'J1.F38', 'J1.F18', 'J1.B15', 'J1.B39', 'J2.55', 'J1.F32', 'C5.2', 'R3.2', 'J2.63', 'J2.72', 'J1.B19', 'J2.15', 'J2.24', 'J2.71', 'J2.12', 'J2.36'})]",
+  "shortusb": "[({'USB_BT_P', 'USB_BT_N'}, {'J1.F12', 'J2.75', 'J1.F13', 'J2.73'})]",
+  "short79": "[({'+3V3_BT', 'SLOT77'}, {'J2.79', 'R4.1', 'J1.B11', 'C6.1', 'J1.B12'})]"
+ },
+ "R4_to_J1_trace_length_mm_including_pad_overlap_excluding_via": 9.185097,
+ "USB_geometry": {
+  "USB_BT_N": [
+   37.416656,
+   2
+  ],
+  "USB_BT_P": [
+   36.866076,
+   2
+  ]
+ }
+}

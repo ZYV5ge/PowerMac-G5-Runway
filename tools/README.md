@@ -1,8 +1,8 @@
 # Rebuild the board preview
 
-The illustration shows the unpopulated v0.8 H28 PCB from each side, with the edge connector at the bottom. The rear view is flipped horizontally to show the board as seen from behind. Teal highlights surface copper under solder mask, amber indicates exposed copper, and white shows the legend. Colors are illustrative and do not specify the finish.
+The illustration shows the unpopulated v0.9 H28 PCB from each side, with the edge connector at the bottom. The rear view is flipped horizontally to show the board as seen from behind. Teal highlights surface copper under solder mask, amber indicates exposed copper, and white shows the legend. Colors are illustrative and do not specify the finish.
 
-Use Python 3.13 with Pillow 13.0.0 and Gerbonara 1.6.3. Pass the directory containing the unpacked v0.8 Gerber and metric Excellon files.
+Use Python 3.13 with Pillow 13.0.0 and Gerbonara 1.6.3. Pass the directory containing the unpacked v0.9 Gerber and metric Excellon files.
 
 ```sh
 python -m pip install Pillow==13.0.0 gerbonara==1.6.3

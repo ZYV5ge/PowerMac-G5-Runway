@@ -1,6 +1,6 @@
 # Sources and provenance
 
-The starting point was an earlier Runway replica project (rev 0.3 and v0.4). This release carries forward the H28 work from v0.5 through v0.8. The maintainer credits Claude Code for the early reconstruction and OpenAI Codex for subsequent revisions and checks. The [design credits and pad comparison](../CREDITS.md) distinguish that account from observations in the PCB files. This is an independent reconstruction. It does not contain Apple manufacturing artwork. No claim is made to external material.
+The starting point was an earlier Runway replica project (rev 0.3 and v0.4). This release carries forward the H28 work from v0.5 through v0.9. The maintainer credits Claude Code for the early reconstruction and OpenAI Codex for subsequent revisions and checks. The [design credits and pad comparison](../CREDITS.md) distinguish that account from observations in the PCB files. This is an independent reconstruction. It does not contain Apple manufacturing artwork. No claim is made to external material.
 
 ## Identifying the machine
 
@@ -18,7 +18,8 @@ Alignment uses the mounting features and the edge-contact array, with the rear v
 ## Parts and design guidance
 
 - [Historical Kyocera 5602 series drawings, pp. 2–5](https://datasheet.octopart.com/245602040000829%2B-AVX-datasheet-12341013.pdf#page=3) and [Kyocera discontinued series sheet](https://ele.kyocera.com/sites/default/files/assets/static/discontinued/5602.pdf). The 80-position H28 candidate fits the drawing. Actual mating is open.
-- [Würth C1 candidate](https://www.we-online.com/components/products/datasheet/885012105020.pdf), [C2–C6 candidate](https://www.we-online.com/components/products/datasheet/885012105012.pdf), [Yageo optional link](https://yageogroup.com/component-documentation/download/specsheet/RC0402JR-070RL).
+- [Würth 1 µF, C1–C6 in A and C6 in B](https://www.we-online.com/components/products/datasheet/885012105012.pdf), [100 nF for B only](https://www.we-online.com/components/products/datasheet/885012205037.pdf), [Yageo optional link](https://yageogroup.com/component-documentation/download/specsheet/RC0402JR-070RL).
+- [Search for the original schematic and bill of materials](oem-search.zh-CN.md) covers 820-1830-A, 922-7152 and 630-7054.
 - [TI differential routing](https://www.ti.com/lit/ug/sllu149e/sllu149e.pdf#page=19) and [return path guidance](https://www.ti.com/lit/an/slla414a/slla414a.pdf#page=8) inform design review. These are not Apple board specifications.
 - [JLC process limits](https://www.jlc.com/portal/vtechnology.html), [domestic milling and bevel conditions](https://www.jlc.com/portal/server_guide_4110.html), [finish FAQ](https://www.jlc.com/portal/server_guide_10579.html/), [ENIG response](https://m.jlc.com/portal/q1i36038.html) and [general design article](https://jlcpcb.com/blog/pcb-gold-fingers). Confirm terms for the actual order.
 

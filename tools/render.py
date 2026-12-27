@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: MIT
 # Copyright (c) 2026 ZYV5ge
-"""Render two bare-board views of Runway H28 v0.8. Pass the unpacked Gerber directory."""
+"""Render two bare-board views of Runway H28 v0.9. Pass the unpacked Gerber directory."""
 import argparse
 from pathlib import Path
 import re

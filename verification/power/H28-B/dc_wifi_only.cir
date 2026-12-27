@@ -1,0 +1,33 @@
+Runway v0.9 H28-B copper-only DC, two assumed 3.3 V sources, ideal currents
+* 20 C copper. J1 aggregate contacts to J2 aggregate contacts.
+* SI suffix m = milli. No host, connector, card or protection models.
+.temp 20
+Vwifi srcw 0 3.3
+Vblu srcb 0 3.3
+Rwifi srcw main 8.21266809004m
+Rblu srcb bt 13.8634833091m
+Rreturn ret 0 0.615921220207m
+Iwifi main ret 0.1
+Iblu bt ret 0
+C1 main ret 0.1u
+C2 main ret 0.1u
+C3 main ret 0.1u
+C4 main ret 0.1u
+C5 main ret 0.1u
+C6 bt ret 1u
+.control
+set numdgt=12
+op
+let wifi_fw_mv = 1000 * (v(srcw) - v(main))
+let bt_fw_mv = 1000 * (v(srcb) - v(bt))
+let return_mv = 1000 * v(ret)
+let wifi_pin_v = v(main) - v(ret)
+let bt_pin_v = v(bt) - v(ret)
+let wifi_total_mv = 1000 * (v(srcw) - wifi_pin_v)
+let bt_total_mv = 1000 * (v(srcb) - bt_pin_v)
+let wifi_ma = -1000 * i(vwifi)
+let bt_ma = -1000 * i(vblu)
+print wifi_fw_mv bt_fw_mv return_mv wifi_total_mv bt_total_mv wifi_pin_v bt_pin_v wifi_ma bt_ma
+quit
+.endc
+.end

@@ -1,0 +1,215 @@
+{
+  "sha256": {
+    "schematic": "f9deaf45108c23eb986d01f5f703c2d0de73f34d1e9c10a393e794a2749259bc",
+    "pcb": "674ff26d3ab8a0e9973ffa4e079f9402f0d4b44f99cbf81b4d47f982441c91e3"
+  },
+  "model": "Copper sheet grid with per-layer plated barrel segments. Resistivity 0.01724 mOhm mm at 20 C. Board thickness 1 mm. Via center spacing 0.185 / 0.565 / 0.185 mm.",
+  "results": [
+    {
+      "rail": "+3V3",
+      "mesh_mm": 0.05,
+      "outer_um": 35,
+      "inner_um": 35,
+      "plating_um": 20,
+      "nodes": 67984,
+      "vias": 20,
+      "mOhm": 8.286037545090101,
+      "excluded_island_nodes": 0,
+      "c_connected": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5"
+      ]
+    },
+    {
+      "rail": "+3V3_BT",
+      "mesh_mm": 0.05,
+      "outer_um": 35,
+      "inner_um": 35,
+      "plating_um": 20,
+      "nodes": 31563,
+      "vias": 4,
+      "mOhm": 13.973646495410053,
+      "excluded_island_nodes": 0,
+      "c_connected": [
+        "C6"
+      ]
+    },
+    {
+      "rail": "GND",
+      "mesh_mm": 0.13,
+      "outer_um": 35,
+      "inner_um": 35,
+      "plating_um": 20,
+      "nodes": 355807,
+      "vias": 68,
+      "mOhm": 0.5994410262708361,
+      "excluded_island_nodes": 1,
+      "c_connected": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6"
+      ]
+    },
+    {
+      "rail": "+3V3",
+      "mesh_mm": 0.032,
+      "outer_um": 35,
+      "inner_um": 35,
+      "plating_um": 20,
+      "nodes": 166450,
+      "vias": 20,
+      "mOhm": 8.238373363998678,
+      "excluded_island_nodes": 0,
+      "c_connected": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5"
+      ]
+    },
+    {
+      "rail": "+3V3_BT",
+      "mesh_mm": 0.032,
+      "outer_um": 35,
+      "inner_um": 35,
+      "plating_um": 20,
+      "nodes": 77496,
+      "vias": 4,
+      "mOhm": 13.804779734467035,
+      "excluded_island_nodes": 0,
+      "c_connected": [
+        "C6"
+      ]
+    },
+    {
+      "rail": "GND",
+      "mesh_mm": 0.115,
+      "outer_um": 35,
+      "inner_um": 35,
+      "plating_um": 20,
+      "nodes": 454639,
+      "vias": 68,
+      "mOhm": 0.5802698082027951,
+      "excluded_island_nodes": 0,
+      "c_connected": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6"
+      ]
+    },
+    {
+      "rail": "+3V3",
+      "mesh_mm": 0.025,
+      "outer_um": 35,
+      "inner_um": 35,
+      "plating_um": 20,
+      "nodes": 272355,
+      "vias": 20,
+      "mOhm": 8.212668090039054,
+      "excluded_island_nodes": 0,
+      "c_connected": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5"
+      ]
+    },
+    {
+      "rail": "+3V3_BT",
+      "mesh_mm": 0.025,
+      "outer_um": 35,
+      "inner_um": 35,
+      "plating_um": 20,
+      "nodes": 126883,
+      "vias": 4,
+      "mOhm": 13.863483309140605,
+      "excluded_island_nodes": 0,
+      "c_connected": [
+        "C6"
+      ]
+    },
+    {
+      "rail": "GND",
+      "mesh_mm": 0.1,
+      "outer_um": 35,
+      "inner_um": 35,
+      "plating_um": 20,
+      "nodes": 602980,
+      "vias": 68,
+      "mOhm": 0.615921220206617,
+      "excluded_island_nodes": 0,
+      "c_connected": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6"
+      ]
+    },
+    {
+      "rail": "+3V3",
+      "mesh_mm": 0.04,
+      "outer_um": 30,
+      "inner_um": 18,
+      "plating_um": 15,
+      "nodes": 106292,
+      "vias": 20,
+      "mOhm": 9.761491652294419,
+      "excluded_island_nodes": 0,
+      "c_connected": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5"
+      ]
+    },
+    {
+      "rail": "+3V3_BT",
+      "mesh_mm": 0.04,
+      "outer_um": 30,
+      "inner_um": 18,
+      "plating_um": 15,
+      "nodes": 49409,
+      "vias": 4,
+      "mOhm": 16.22819709776369,
+      "excluded_island_nodes": 0,
+      "c_connected": [
+        "C6"
+      ]
+    },
+    {
+      "rail": "GND",
+      "mesh_mm": 0.115,
+      "outer_um": 30,
+      "inner_um": 18,
+      "plating_um": 15,
+      "nodes": 454639,
+      "vias": 68,
+      "mOhm": 0.8517805480797761,
+      "excluded_island_nodes": 0,
+      "c_connected": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6"
+      ]
+    }
+  ],
+  "power_geometry_sha256": "e8218d1957538bdc80aaf68fc849ffcdf13f20de2461604dffdd2ed08ed324bb",
+  "same_geometry_as": "674ff26d3ab8a0e9973ffa4e079f9402f0d4b44f99cbf81b4d47f982441c91e3"
+}

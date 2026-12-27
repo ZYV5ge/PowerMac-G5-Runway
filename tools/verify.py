@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: MIT
 # Copyright (c) 2026 ZYV5ge
-"""Offline consistency checks for Runway v0.8 H28. Python 3.10+, standard library.
+"""Offline consistency checks for Runway v0.9 H28. Python 3.10+, standard library.
 
 Reads the checked-in KiCad 9 text, X2 pad labels, drill coordinates and saved
 reports. No CAD execution, connectivity extraction or hardware tests are run.
@@ -51,13 +51,23 @@ def check_project():
     pcb = (CAD / "runway_replica.kicad_pcb").read_text(encoding="utf-8")
     sch = (CAD / "runway_replica.kicad_sch").read_text(encoding="utf-8")
     for text in pcb, sch:
-        require('(rev "0.8-H28")' in text, "Unexpected project revision")
+        require('(rev "0.9-H28")' in text, "Unexpected project revision")
     require(re.search(r'\(general\s+\(thickness 1(?:\.0+)?\)', pcb), "Expected 1 mm PCB")
     for name in re.findall(r'\(footprint "runway:([^"]+)"', pcb):
         required.append("runway.pretty/" + name + ".kicad_mod")
     required.extend(re.findall(r'\(model "\$\{KIPRJMOD\}/([^"]+)"', pcb))
     for name in required:
         require((CAD / name).stat().st_size, f"Empty project file: {name}")
+    for i in range(1, 7):
+        ref = f"C{i}"
+        key = f'(property "Reference" "{ref}"'
+        fp = next(block for block in pcb.split('\n\t(footprint ') if key in block)
+        part = next(block for block in sch.split('(symbol (lib_id ') if key in block)
+        require(all('(property "Value" "1uF"' in block for block in (fp, part)), ref + " value")
+        require('(property "MPN" "885012105012"' in part and '885012105012.pdf' in part, ref + " part")
+        require('models/MLCC_1UF.step' in fp and 'MLCC_10' not in fp, ref + " model")
+        require(ref + ".1" in load("copper.json")["+3V3_BT" if i == 6 else "+3V3"], ref + " supply")
+        require(ref + ".2" in load("copper.json")["GND"], ref + " return")
     for ref in OPEN:
         key = f'(property "Reference" "{ref}"'
         block = next((s for s in pcb.split('\n\t(footprint ') if key in s), "")
@@ -156,6 +166,24 @@ def check_assembly(data, expected):
             require(int(row[2]) == 0 and "DNP" in row[-1].upper(), f"BOM DNP: {ref}")
         else:
             require(int(row[2]) == len(row[1].split()), f"BOM quantity: {ref}")
+    other = ASM / "alternate-B"
+    for build, place, bom in [("A", positions, rows(ASM / "BOM.csv")),
+                              ("B", rows(other / "positions-B.csv"), rows(other / "BOM-B.csv"))]:
+        require(len(place) == len(positions), "Variant placement count")
+        for a, b in zip(positions, place):
+            ref = a[0]
+            require(ref == b[0] and a[2:] == b[2:], ref + " placement changed")
+            if ref == "J2":
+                require(a == b, "J2 changed")
+                continue
+            sub = build == "B" and ref != "C6"
+            mpn, val = ("885012205037", "100nF") if sub else ("885012105012", "1uF")
+            matches = [r for r in bom if ref in r[1].split()]
+            require(b[1] == val and len(matches) == 1 and mpn in matches[0][3]
+                    and int(matches[0][2]) == len(matches[0][1].split()), build + " BOM " + ref)
+        require([r for r in bom if r[0] != "MLCC"] == [r for r in rows(ASM / "BOM.csv")
+                if r[0] != "MLCC"], build + " non-MLCC lines")
+    print("OK  Build A and B assignments, matched parts, positions and power rails")
     pads = [xy for pin, points in expected.items() if pin.split(".")[0] in FITTED
             and pin.split(".")[1].isdigit() for xy in points]
     paste = [xy for _, _, xy in flashes(data["gtp"])]

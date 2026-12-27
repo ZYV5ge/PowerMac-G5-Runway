@@ -9,7 +9,7 @@
 	(paper "A4")
 	(title_block
 		(title "Runway H28   2.8 mm")
-		(rev "0.8-H28")
+		(rev "0.9-H28")
 	)
 	(layers
 		(0 "F.Cu" signal)
@@ -246,7 +246,7 @@
 	(net 87 "unconnected-(J2-PadMP2)")
 	(net 88 "SLOT81")
 	(net 89 "SLOT77")
-	(footprint "runway:C_0402_WE_050_10u"
+	(footprint "runway:C_0402_WE_050"
 		(layer "F.Cu")
 		(uuid "1c2782a5-f022-473d-9f71-a293bf0a9178")
 		(at 108.76 69.368)
@@ -261,7 +261,7 @@
 				)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "1uF"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -331,8 +331,8 @@
 			(uuid "c95335b0-01c6-5642-9d8b-fa5e8dbddd97")
 		)
 		(fp_rect
-			(start -0.6 -0.35)
-			(end 0.6 0.35)
+			(start -0.525 -0.275)
+			(end 0.525 0.275)
 			(stroke
 				(width 0.08)
 				(type default)
@@ -360,7 +360,7 @@
 			(uuid "1731e30d-d8a1-403d-b6e4-47a2a6db5661")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/models/MLCC_10UF.step"
+		(model "${KIPRJMOD}/models/MLCC_1UF.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -457,8 +457,8 @@
 			(uuid "de10e408-6055-5458-88a0-133e4d75c90e")
 		)
 		(fp_rect
-			(start -0.6 -0.35)
-			(end 0.6 0.35)
+			(start -0.525 -0.275)
+			(end 0.525 0.275)
 			(stroke
 				(width 0.08)
 				(type default)
@@ -677,8 +677,8 @@
 			(uuid "7c1ea6c4-e5f3-5046-9c54-6130d9ae76ca")
 		)
 		(fp_rect
-			(start -0.6 -0.35)
-			(end 0.6 0.35)
+			(start -0.525 -0.275)
+			(end 0.525 0.275)
 			(stroke
 				(width 0.08)
 				(type default)
@@ -4601,8 +4601,8 @@
 			(uuid "45949746-d007-5b98-973e-8f03c53f7cac")
 		)
 		(fp_rect
-			(start -0.6 -0.35)
-			(end 0.6 0.35)
+			(start -0.525 -0.275)
+			(end 0.525 0.275)
 			(stroke
 				(width 0.08)
 				(type default)
@@ -4903,8 +4903,8 @@
 			(uuid "651a6f56-35f9-5a6a-bb31-a245975d8733")
 		)
 		(fp_rect
-			(start -0.6 -0.35)
-			(end 0.6 0.35)
+			(start -0.525 -0.275)
+			(end 0.525 0.275)
 			(stroke
 				(width 0.08)
 				(type default)
@@ -5239,8 +5239,8 @@
 			(uuid "52734d93-e159-5c18-9b9c-f954e4c51baf")
 		)
 		(fp_rect
-			(start -0.6 -0.35)
-			(end 0.6 0.35)
+			(start -0.525 -0.275)
+			(end 0.525 0.275)
 			(stroke
 				(width 0.08)
 				(type default)
@@ -5489,7 +5489,7 @@
 			)
 		)
 	)
-	(gr_text "RUNWAY v0.8  H28"
+	(gr_text "RUNWAY v0.9  H28"
 		(at 84.8 48.48 0)
 		(layer "F.SilkS")
 		(uuid "a880641f-0672-4c41-9fcf-69a59e321864")
@@ -5511,7 +5511,7 @@
 			)
 		)
 	)
-	(gr_text "RUNWAY v0.8 H28  BACK"
+	(gr_text "RUNWAY v0.9 H28  BACK"
 		(at 88.8 48.8 0)
 		(layer "B.SilkS")
 		(uuid "a3a1bb6a-6ca0-46b6-8ab6-a6e90a74a57c")
