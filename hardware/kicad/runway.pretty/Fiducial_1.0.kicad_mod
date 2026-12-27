@@ -1,0 +1,5 @@
+(footprint "Fiducial_1.0" (version 20221018) (generator pcbnew) (layer "F.Cu") (attr board_only exclude_from_pos_files exclude_from_bom)
+  (fp_text reference "REF**" (at 0 2.2) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))) (tstamp dbfa4adb-37f7-4266-95fd-eb7b6f4abb91))
+  (fp_text value "FID" (at 0 0) (layer "F.SilkS") hide (effects (font (size 1.27 1.27) (thickness 0.15))) (tstamp 1bdd367a-8dac-436e-8113-cbe54368fd5c))
+  (pad "" smd circle (at 0 0) (size 1 1) (layers "F.Cu" "F.Mask") (solder_mask_margin 0.88) (clearance 0.88) (tstamp 16205ce0-52a0-4fd8-bb59-d8f5c9da1ca8) (property pad_prop_fiducial_glob))
+  (fp_circle (center 0 0) (end 1.5 0) (stroke (width 0.05) (type default)) (fill none) (layer "F.CrtYd") (tstamp 578a1891-63a8-596a-99dc-2a496e1e3e9c)))

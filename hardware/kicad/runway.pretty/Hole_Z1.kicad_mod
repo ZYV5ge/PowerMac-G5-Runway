@@ -1,0 +1,7 @@
+(footprint "Hole_Z1" (version 20221018) (generator pcbnew) (layer "F.Cu") (attr exclude_from_pos_files exclude_from_bom)
+  (fp_text reference "REF**" (at 4.032 -0.024) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))) (tstamp da7bfabd-1978-4c74-b6d0-41e254abb435))
+  (fp_text value "Z1" (at 0 0) (layer "F.SilkS") hide (effects (font (size 1.27 1.27) (thickness 0.15))) (tstamp c4c79260-da7d-411c-82d7-78d627cfa315))
+  (pad "1" thru_hole circle (at 0 0) (size 4.2 4.2) (drill 3.5) (layers "*.Cu" "*.Mask") (tstamp dd24ad7b-af74-4e47-b2e1-6e9d7cf57518))
+  (pad "1" smd rect (at 1.592 1.296) (size 8.56 8.48) (layers "B.Cu" "B.Mask") (thermal_bridge_angle 45) (tstamp cea7a94b-740b-449d-8444-1729030ca225))
+  (fp_circle (center 0 0) (end 2.54 0) (stroke (width 0.05) (type default)) (fill none) (layer "F.CrtYd") (tstamp c4bbbb31-a81f-5167-ba40-4d1a04b69845))
+  (fp_rect (start -2.888 -3.144) (end 6.072 5.736) (stroke (width 0.05) (type default)) (fill none) (layer "B.CrtYd") (tstamp 7b002f51-a4d0-5421-8017-3cce46e08ed3)))

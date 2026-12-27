@@ -1,0 +1,8 @@
+(footprint "R_HandLink_NoPaste" (version 20221018) (generator pcbnew) (layer "F.Cu") (attr smd exclude_from_pos_files exclude_from_bom)
+  (fp_text reference "REF**" (at 2.92 0) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))) (tstamp f19eaeaa-3639-47dd-abf2-15e8677ba1b7))
+  (fp_text value "DNP" (at 0 0) (layer "F.SilkS") hide (effects (font (size 1.27 1.27) (thickness 0.15))) (tstamp 3334bdf6-4a63-467d-9dd4-9855aada2563))
+  (fp_line (start -0.096 -0.496) (end 0.096 -0.496) (stroke (width 0.15) (type default)) (layer "F.SilkS") (tstamp f9b7a345-25e9-405b-91ca-e1ae60026ba0))
+  (fp_line (start -0.096 0.496) (end 0.096 0.496) (stroke (width 0.15) (type default)) (layer "F.SilkS") (tstamp 1fa38f24-4023-4617-93e0-bb73d321a25e))
+  (pad "1" smd rect (at -0.6 0) (size 0.7 0.68) (layers "F.Cu" "F.Mask") (thermal_bridge_angle 45) (tstamp 5d0bd30f-a9af-471b-b87c-0db30dc50af5))
+  (pad "2" smd rect (at 0.6 0) (size 0.7 0.68) (layers "F.Cu" "F.Mask") (thermal_bridge_angle 45) (tstamp 1731e30d-d8a1-403d-b6e4-47a2a6db5661))
+  (fp_rect (start -1.14 -0.54) (end 1.14 0.54) (stroke (width 0.05) (type default)) (fill none) (layer "F.CrtYd") (tstamp 2198e198-c724-54ab-a702-6078849b2f83)))
