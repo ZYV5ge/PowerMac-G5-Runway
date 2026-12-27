@@ -1,0 +1,18 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: runway v0.9 h28 b isolated constant-current example, no host recharge or card
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+Operating point simulation skipped by 'uic',
+  now using transient initial conditions.
+
+No. of Data Rows : 1111
+vmain               =  3.100000e+00
+vbt                 =  3.200000e+00
+droop_main_mv = 2.000000000000e+02
+droop_bt_mv = 1.000000000000e+02
+ngspice-44.2 done
